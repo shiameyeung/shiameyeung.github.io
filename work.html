@@ -43,8 +43,8 @@
   </nav>
   <main id="work-cases">
     <article id="baseconnect" class="work-case" aria-labelledby="baseconnect-summary"><h2 id="baseconnect-summary" class="case-title">Baseconnect</h2>
-      <p class="case-lead" data-t="baseconnect.lead">Baseconnectのインターンとして、企業情報の抽出とデータ品質の改善に携わっています。WebページやPDFの情報が構造化される過程を調べ、抽出漏れや誤抽出、データの誤りの原因を特定し、生成パイプラインの修正と検証を進めています。3か月で作成した190件のPRは、同僚のレビューを経てマージされました。この取り組みの中で、特定のデータ項目の精度は40％台から85％に、データカバー率は30％台から75％に改善しました。</p>
-      <section id="engineering-examples" class="engineering-examples"><h2 data-t="examples.title" data-rail-key="chapter.examples">PR件数の背景にある、三つの修正例</h2><ul><li data-t="example.pdf">PDFの重複文字：文字の座標を調べて原因を特定。通常のページでは追加処理を省き、境界条件も検証しました。</li><li data-t="example.clean">有効なページの誤削除：処理をたどって前処理ルールの誤判定を調査。抽出結果が復元されたことと、新たな誤りの有無を確認しました。</li><li data-t="example.source">出典情報の欠落：データの生成側と受信側を調査。出典をたどれるようにし、受信時のチェックを追加しました。</li></ul><aside class="lead-card challenge-entry"><p data-t="lead.card">このページでは、仕事の進め方を紹介しています。データの修正方法をツールにまとめ、本番パイプラインの改善につなげた経験は、別のページに詳しく載せています。</p><a class="challenge-button" href="challenge.html"><span data-t="lead.link">最も難しかった開発経験を見る</span><span aria-hidden="true">→</span></a></aside></section><p class="metric-definition" data-t="metric.scope">2026年6月初旬〜9月初旬、担当した開発中のデータ項目で、人による作業とAIの支援を組み合わせて改善を進めました。この期間に、精度は40％台から85％、データカバー率は30％台から75％へと変化しました。</p><p class="metric-definition" data-t="metric.formula">精度＝正しく抽出できた件数 ÷ 抽出した総件数。データカバー率＝抽出した総件数 ÷ 正解データの件数。</p><div id="jobs" class="reading-chapter"><h2 data-nav="chapter.approach">仕事の進め方</h2>
+      <p class="case-lead" data-t="baseconnect.lead">Baseconnectのインターンとして、企業データの抽出・品質改善から、新しいデータ領域をゼロから支えるバックエンド基盤の設計・本番導入まで担当しています。WebページやPDFから構造化データを作る過程の誤抽出・欠落を突き止めてパイプラインを改善し、担当した企業データ項目では抽出精度を40％台から85％、データカバー率を30％台から75％へ引き上げました。さらに大規模データの低コスト選別、外部検索ソースの切り替え、数百万件データの月次一括公開に加え、直近では新しいデータ領域のリレーショナルDB設計（十数テーブル）・4種類の書き込みAPI・人手ロック保護・データ基盤同期を一貫して構築し、初版を本番リリースしています。約8か月で作成した300件近くのPRがマージされ、120件以上の同僚PRレビューと70件以上の課題解決に取り組みました。</p>
+      <section id="engineering-examples" class="engineering-examples"><h2 data-t="examples.title" data-rail-key="chapter.examples">PR件数の背景にある、三つの修正例</h2><ul><li data-t="example.pdf">PDFの重複文字：文字の座標を調べて原因を特定。通常のページでは追加処理を省き、境界条件も検証しました。</li><li data-t="example.clean">有効なページの誤削除：処理をたどって前処理ルールの誤判定を調査。抽出結果が復元されたことと、新たな誤りの有無を確認しました。</li><li data-t="example.source">出典情報の欠落：データの生成側と受信側を調査。出典をたどれるようにし、受信時のチェックを追加しました。</li></ul><aside class="lead-card challenge-entry"><p data-t="lead.card">このページでは、仕事の進め方を紹介しています。データの修正方法をツールにまとめ、本番パイプラインの改善につなげた経験は、別のページに詳しく載せています。</p><a class="challenge-button" href="challenge.html"><span data-t="lead.link">最も難しかった開発経験を見る</span><span aria-hidden="true">→</span></a></aside></section><div id="jobs" class="reading-chapter"><h2 data-nav="chapter.approach">仕事の進め方</h2>
     <section class="job" id="work-m5" data-rail-icon="work" style="--tint:#f5f5f7;--tone:#424245;--paper:#ffffff"><div id="work-m5-detail" class="reading-detail"><div data-reading-heading><div class="job-head">
         <span class="app-badge" aria-hidden="true">🗂</span>
         <div><h2 data-rail-key="chapter.m5">調査を再開できる、自分用のダッシュボード</h2><p class="step">課題・根拠・進捗・次の作業をまとめて記録</p></div>
@@ -78,7 +78,7 @@
       </div></div><div class="reading-detail-body">
 
       <div class="job-body">
-        <p>データを修正するときは、もともと正しかったデータへの影響も確かめます。比較に使うサンプルと判定基準をそろえ、変更前後で何が変わったかを確認します。正しくなった結果と新たに誤りが生じた結果をそれぞれ数え、追加の修正が必要か判断しています。</p>
+        <p>データを修正するときは、もともと正しかったデータへの影響も確かめます。比較に使うサンプルと判定基準をそろえ、変更前後で何が変わったかを確認します。Webページの変化やモデルの出力の揺れを切り分けたい場面では、保存しておいた同じ数百社分のページに対して新しいコードを2回続けて実行し、両方とも安定して出力された結果で実質的な改善を測っています。正しくなった結果と新たに誤りが生じた結果をそれぞれ数え、追加の修正が必要か判断しています。</p>
         <div class="ui"><div class="ui-bar"><span class="ui-title">変更前後の結果を比較</span></div>
       <div class="comparison"><span>変更前</span><span aria-hidden="true">↔</span><span>変更後</span></div>
       <div class="ui-note">同じサンプルで比較</div>
@@ -105,8 +105,8 @@
         <div><h2 data-rail-key="chapter.model-cost">低コストのモデルで修正候補を絞り込む</h2><p class="step">ルールとモデルの判定を、人が確認したサンプルで検証</p></div>
       </div></div><div class="reading-detail-body"><div class="job-body job-prose">
         <p>Web上の情報をまとめて確認する際、全件に有料モデルを使うと費用がかかります。低コストのモデルだけでは、正しい記録まで修正候補に入ることがあります。そこで、確度が高いと判定した修正候補のうち、実際に修正が必要なものの割合を95％以上にすることを目標にしました。</p>
-        <p>ルールでの絞り込みと、低コストのモデルによる二つの確認を組み合わせる取り組みに携わりました。複数の条件を満たした記録だけを、確度の高い修正候補としました。まず人が判定済みのサンプルと照合し、その後、新たに抽出したサンプルで事前の判定を伏せ、基準を満たすかを検証しました。</p>
-        <p>検証基準を満たしたグループの候補は低コストで選別でき、有料モデルの利用を大きく減らせました。判断の難しいケースには、有料モデルで追加確認する選択肢も残しました。</p>
+        <p>明確なルールでの絞り込みと、追加課金の発生しない軽量モデルによる二段階の確認を組み合わせ、複数の条件が一致した記録だけを確度の高い修正候補としました。過去の変更履歴から欠落データを補う場面でも、既存の判定記録とルール・軽量モデルを組み合わせて候補を作り、別セッションの独立レビューで「同じ所在地で社名が似ている別法人を取り違えるリスク」が見つかった際は条件を絞り直して書き込み済みの境界ケースも自ら差し戻しました。</p>
+        <p>事前の判定を伏せた新サンプルでの検証で95％以上の精度基準を満たしたうえで既存データ全体の選別を完了し、外部の有料モデルや有料検索枠を消費せずに確認と欠落データの復元を進められました。判断の難しい境界ケースだけを個別確認に回しています。</p>
       </div></div></div>
     </section>
     <section class="job" id="work-source-evidence" data-rail-icon="work" style="--tint:#f5f5f7;--tone:#424245;--paper:#ffffff">
@@ -118,6 +118,43 @@
         <p>確認が必要な情報は候補として残し、互いに独立した情報源の内容や日付を突き合わせました。根拠の強さと情報の一致度を点数にし、基準を満たしたものを採用しました。情報が食い違うものや、根拠が足りないものは追加確認に回しました。</p>
         <p>複数の根拠に支えられた記録を拾い上げ、同じ精度基準を保ちながら、収録できる情報の範囲を広げました。</p>
       </div></div></div>
+    </section>
+    <section class="job" id="work-search-source" data-rail-icon="work" style="--tint:#f5f5f7;--tone:#424245;--paper:#ffffff">
+      <div id="work-search-source-detail" class="reading-detail"><div data-reading-heading><div class="job-head">
+        <span class="app-badge" aria-hidden="true">🧭</span>
+        <div><h2 data-rail-key="chapter.search-source">モデルを疑う前に、上流の検索結果の揺れを確かめる</h2><p class="step">同じ条件での反復実験で原因を切り分け、検索コストと取得率を同時に改善</p></div>
+      </div></div><div class="reading-detail-body"><div class="job-body job-prose">
+        <p>Web上の対象ページを探す処理で約1割の取りこぼしがあり、当初は判定用のモデルをより高性能で高価なものに替える案が挙がっていました。一方で、別の外部検索APIへ乗り換える案には「従来の検索結果に付く特殊な情報欄が使えなくなる」という懸念がありました。</p>
+        <p>同じ検索語を短い間隔で繰り返す実験を行ったところ、モデルの判定ミスはごくわずかで、従来の外部検索API側で返却結果が大きく揺れていることが分かりました。あわせて全データを集計し、懸念されていた特殊欄にしか情報がないケースが全体の1％未満にとどまることを確かめたうえで、検索APIの切り替えと表記ゆれ・転送リンク対策を実装しました。</p>
+        <p>モデルの単価を上げることなく、検索1回あたりの費用を約3分の1に抑えながら、無作為サンプルでの取得率を大きく引き上げました。</p>
+      </div></div></div>
+    </section>
+    <section class="job" id="work-staged-release" data-rail-icon="work" style="--tint:#f5f5f7;--tone:#424245;--paper:#ffffff">
+      <div id="work-staged-release-detail" class="reading-detail"><div data-reading-heading><div class="job-head">
+        <span class="app-badge" aria-hidden="true">📅</span>
+        <div><h2 data-rail-key="chapter.staged-release">下流との約束とデータ鮮度を両立する、月次一括公開と件数制限</h2><p class="step">未変更データの確認日更新・変更値の一時保持・年替わりピークの段階配信</p></div>
+      </div></div><div class="reading-detail-body"><div class="job-body job-prose">
+        <p>数百万件規模で巡回更新するデータが毎晩そのまま主テーブルを書き換えていたため、毎月十数日にわたって外部連携APIへ小刻みに差分が流れ、月1回のまとまった更新を想定する利用側の期待とずれていました。ただ、巡回中の同期を単純に止めると、値が変わっていない大多数のデータの「最終確認日」まで更新されなくなり、年替わりで数百万件が一斉に更新対象になる時期には下流へ負荷が集中します。</p>
+        <p>すべての書き込み経路と四つの下流システムの仕様を洗い出し、「値が変わらない記録は従来どおり毎日確認日を更新し、値が変わった記録だけを一時保持して毎月決まった日にまとめて反映し、年替わりの大量更新時は1日あたりの上限を設けて段階的に送り出す」仕組みを設計・実装しました。</p>
+        <p>日々の確認日の鮮度を保ちながら外部連携の更新タイミングを月次にそろえ、年替わりのピーク負荷も抑えられる構成にしました。</p>
+      </div></div></div>
+    </section>
+    <section class="job" id="work-new-domain" data-rail-icon="work" style="--tint:#f5f5f7;--tone:#424245;--paper:#ffffff">
+      <div id="work-new-domain-detail" class="reading-detail"><div data-reading-heading><div class="job-head">
+        <span class="app-badge" aria-hidden="true">🧱</span>
+        <div><h2 data-rail-key="chapter.new-domain">新しいデータ領域のDB・書き込みAPI・同期基盤をゼロから設計し、初版を本番導入</h2><p class="step">十数テーブルの正規化設計・AI表記揺れと人手修正の両立・数千件の実データ事前検証・企画向け1コマンド投入ツール</p></div>
+      </div></div><div class="reading-detail-body"><div class="job-body job-prose">
+        <p>直近では既存パイプラインの改善から一歩進み、新しい企業データ領域をゼロから格納・管理・配信するバックエンド基盤の立ち上げを任されました。階層分類、動的な属性項目、選択肢マスタ、シリーズ共通値、企業単位の共通情報、導入事例など構造の異なるデータを一貫して扱う必要があり、さらに上流のAI再抽出では実行のたびに名称や表記が揺れやすく、非エンジニアの企画メンバーがデータ投入を運用しながら人手での個別修正も行うため、「不正データを入り口で防ぐ厳密さ」「重複発番や人手修正の上書き事故ゼロ」「企画メンバーが迷わず使える手軽さ」を同時に満たす設計が求められました。</p>
+        <p>① データモデリングと制約設計：十数個のリレーショナルテーブルと型・整合性制約をゼロから設計し、初期案を見直して複数テーブルに散らばっていた重複管理列を統合・簡素化しました。マスタ辞書をS3から一括取り込みして下流へ同期するバッチも整備しています。② 4種類の書き込みAPIと保護・同期：主データ・シリーズ・企業共通値・事例の4系統の書き込みAPIとサービスアカウント認証を実装。型番や正規化名から機械的に安定キーを生成して重複登録を防ぎ、同時書き込みの競合制御と「列単位・セル単位の人手ロック保護」を組み込み、保存トランザクション内で優先採用値や最終確認日を計算して下流のデータ基盤S3へリアルタイム同期する構成にしました。③ 実データ数千件の事前リプレイと企画向けツール：レビュー提出前に本番と同構成のローカルDBへ数千件の実リクエストを流し込み、エラーゼロと2回連続投入での完全な冪等性を実証。企画メンバーが環境構築なしでコマンド一つで投入できる書き出しプログラムと、企画・開発それぞれの読み手に合わせた図解入り仕様書も用意しました。</p>
+        <p>マイグレーション、マスタ取り込み、4種類の書き込みAPI、ロック保護、データ基盤同期を段階的に積み上げた一連のPRがすべてレビューを通過してマージされ、初版の本番デプロイまで完了。企画チームがそのまま実データを投入・運用できる基盤として稼働を開始しました。</p>
+      </div><div class="ui" aria-hidden="true"><div class="ui-bar"><span class="ui-title">ゼロから構築した新規データ領域の書き込み・保護・同期フロー</span></div>
+      <div class="layers">
+        <div class="layer"><span class="layer-n">1</span><span>上流抽出データ ＋ 企画向け1コマンド投入ツール</span></div>
+        <div class="layer"><span class="layer-n">2</span><span>4種類の書き込みAPI（安定キー照合・競合制御・人手ロック保護）</span></div>
+        <div class="layer"><span class="layer-n">3</span><span>十数個のリレーショナルテーブル ＋ マスタ辞書（制約で不正値を遮断）</span></div>
+        <div class="layer"><span class="layer-n">4</span><span>トランザクション内で採用値・確認日を計算 → データ基盤（S3）へ即時同期</span></div>
+        <div class="ui-note">本番導入前に数千件の実リクエストをローカルDBへ流し込み、エラー0件と再実行時の冪等性を検証</div>
+      </div></div></div></div>
     </section>
     <section class="job" id="work-m4" data-rail-icon="work" style="--tint:#f5f5f7;--tone:#424245;--paper:#ffffff"><div id="work-m4-detail" class="reading-detail"><div data-reading-heading><div class="job-head">
         <span class="app-badge" aria-hidden="true">🧹</span>
@@ -141,11 +178,11 @@
       </div></div><div class="reading-detail-body">
 
       <div class="job-body">
-        <p>繰り返し発生するデータの誤りに対応するため、修正処理を再利用できるtransformにまとめました。dry-runで確認し、バックアップを取って本番で実行した後、結果を確かめます。同じ方針で本番パイプラインを修正するPRも作成し、誤りの発生を減らしています。1.5か月、約180時間で38件のデータ修正タスクを解決しました。</p>
+        <p>繰り返し発生する本番データの誤りに対応するため、修正処理を再利用できるtransformにまとめました。dry-runで差分を確認し、バックアップを取って本番で実行した後、結果を検証します。同時に発生源の本番パイプラインにも修正PRを出し、再発を防いでいます。一括修正ツールの複数ラベル項目への拡張や、新ルール公開翌日の本番ログ確認による社名変更ケースの即日対応などを含め、約8か月で70件以上のデータ品質・基盤課題を推進しました。</p>
         <div class="ui"><div class="ui-bar"><b>既存データと、誤りが生じる処理を直す</b></div><div class="layers"><div class="layer"><b>1</b><span>既存データをtransformで修正</span></div><div class="layer"><b>2</b><span>本番パイプラインの修正PRを作成</span></div><div class="layer"><b>3</b><span>次のバッチで再利用し、結果を確認</span></div></div><p class="ui-note">読み取りのみで確認 → dry-run → バックアップ → 本番実行 → 結果確認</p></div>
       </div>
     </div></div></section></div>
-      <section class="method" id="work-method"><div id="work-method-detail" class="reading-detail"><div data-reading-heading><h2 data-t="method.title">AIと進める調査・開発</h2></div><div class="reading-detail-body"><p data-t="method.body">Claudeを開発に活用し、作業を九つの段階に分けています。①私が課題と目標を定める、②AIに調査を依頼する、③私が調査結果の妥当性を判断する、④AIにコード案の作成を依頼する、⑤私が気になる点やリスクの高い箇所を確認する、⑥修正案を調整してPRを作成する、⑦受け入れ基準をMarkdownファイル（.md）に書く、⑧マージ後に基準に沿って検証する、⑨結果をPRのコメントに残す、という流れです。前の議論を引き継がないエージェントにも、反例の検討やレビューを依頼します。課題を明確にし、方針を選び、実際の業務に合う結果が得られたかを確かめることを大切にしています。</p><aside class="lead-card workflow-entry"><p data-t="job.body">出典や進捗を記録する進め方を、自分の就職活動にも活用。</p><a href="apps.html?lang=ja#job-workflow"><span data-t="job.link_label">資料と進捗の管理例を見る</span> <span aria-hidden="true">→</span></a></aside></div></div></section>
+      <section class="method" id="work-method"><div id="work-method-detail" class="reading-detail"><div data-reading-heading><h2 data-t="method.title">AIと進める調査・開発</h2></div><div class="reading-detail-body"><p data-t="method.body">Claudeを開発に活用し、作業を九つの段階に分けています。①私が課題と目標を定める、②AIに調査を依頼する、③私が調査結果の妥当性を判断する、④AIにコード案の作成を依頼する、⑤私が気になる点やリスクの高い箇所を確認する、⑥修正案を調整してPRを作成する、⑦受け入れ基準をMarkdownファイル（.md）に書く、⑧マージ後に基準に沿って検証する、⑨結果をPRのコメントに残す、という流れです。コードを書いた後には前の議論を引き継がない新しいセッションで実際の差分に抜けがないかを検証し、同じ箇所を触っている同僚の作業中PRとも事前に仮マージして競合を防いでいます。また、仕様書や重要な報告は企画側・開発側など読み手ごとに要点を分けて具体例と図解を添え、背景を知らない読み手の視点で一度で理解できるかを確かめてから共有し、120件以上の同僚PRのコードレビューでも、手元での再現と読み取り専用の確認を通じて「人手で不合格とした記録が後から届いた自動判定で上書きされる」といった見えにくい不具合をマージ前に防いでいます。</p><aside class="lead-card workflow-entry"><p data-t="job.body">出典や進捗を記録する進め方を、自分の就職活動にも活用。</p><a href="apps.html?lang=ja#job-workflow"><span data-t="job.link_label">資料と進捗の管理例を見る</span> <span aria-hidden="true">→</span></a></aside></div></div></section>
     </article>
     <article id="holly" class="work-case" aria-labelledby="holly-summary"><header class="case-head"><h2 id="holly-summary" data-rail-key="chapter.summary">販売担当者の料金戦略を反映する、ホテルの在庫・料金管理</h2><p class="case-role"><strong>Holly Travel（和旅）｜2017年12月〜2021年12月｜CEOアシスタント（業務改善・開発調整担当）</strong></p></header><div class="case-copy"><section class="case-part" id="holly-context"><h3 data-rail-label="" data-rail-icon="work">ホテルの在庫・料金を管理するシステム</h3><p>Holly Travelは、B2Bのホテル予約・販売事業を行っていました。ホテルや仕入先と販売チャネルをつなぐシステムで、客室情報、在庫、料金を管理していました。</p><p>販売担当者は、市場の状況に合わせて、客室や宿泊日ごとの在庫の料金を調整します。担当者の料金戦略を日々の販売に反映し、在庫から得られる収益を高めることが、このシステムの目的でした。</p><p>仕入先と販売チャネルはAPIを通じて連携しています。担当者が管理画面で料金調整のルールを設定すると、自動で適用される仕組みです。販売先には、オンライン旅行プラットフォームや店舗を持つ旅行代理店が含まれます。</p></section><section class="case-part" id="holly-role"><h3 data-rail-label="" data-rail-icon="work">実際の操作を観察し、画面案と要件にまとめる</h3><p>CEO直属のアシスタントとして、業務要件の整理と開発調整を担当しました。料金調整に携わる担当者の操作を観察し、必要な機能を整理しました。約5〜10名の開発メンバーと実現できる範囲や難しさを確認し、業務側にも説明しました。双方と相談して、担当者が使いやすく、開発上も実現できる画面案をまとめ、デモと要件文書を作成しました。</p></section><section class="case-part" id="holly-tradeoff"><div id="holly-tradeoff-detail" class="reading-detail"><div data-reading-heading><h3 data-rail-label="" data-rail-icon="work">判断の例：請求書を照合し、経理が確認してから取り込む</h3></div><div class="reading-detail-body"><p>経理からは、ホテルの請求書情報を社内システムの買掛金情報へ全自動で取り込みたいという要望がありました。私は費用・納期・精度を踏まえて開発側と調整し、まず情報を照合し、その結果を経理担当者が確認してから取り込む方式にまとめました。この機能は本番導入され、実現可能な範囲で自動化しながら、経理の最終判断を残す流れになりました。</p></div></div></section><section class="case-part" id="holly-approach"><div id="holly-approach-detail" class="reading-detail"><div data-reading-heading><h3 data-rail-label="" data-rail-icon="work">開発の進行と、ほかの業務要件</h3></div><div class="reading-detail-body"><p>ガントチャート、タスクの依存関係、工数・コスト、メンバーの稼働可能時間を確認して進捗を管理しました。作業が止まったときは制約を整理し、同じ業務目的を満たす代替案を比較しました。テスト、修正、利用者向けの研修、使用後のフィードバックまで継続して対応しました。</p><p>旅行商品の販売・流通システム、社内の財務管理システム、評価に基づく賞与計算システムの要件整理にも参加しました。</p><p>現場で必要な仕事をもとに面接の質問と評価基準を整理し、評価、面接、新人研修にも参加しました。</p></div></div></section></div></article>
     <article id="studio" class="work-case" aria-labelledby="studio-summary"><header class="case-head"><h2 id="studio-summary" data-rail-key="chapter.summary">MapleStory Mの韓国サーバーで遊ぶ中国語圏のプレイヤーに、攻略とサービスを届ける</h2><p class="case-role"><strong>Studio Keya_cc｜2019年11月〜2025年12月｜事業の立ち上げ・運営</strong></p></header><div class="case-copy"><section class="case-part" id="studio-context"><h3 data-rail-label="" data-rail-icon="work">中国語圏のプレイヤーが抱えていた課題</h3><p>MapleStory Mの韓国サーバーで遊ぶ中国語圏のプレイヤーは、支払いに加え、韓国語の情報や複雑なイベントルールの理解、予算の使い方にも課題を抱えていました。アップデートごとの内容、参加方法、予算の使い方を中国語でまとめて伝えました。</p></section><section class="case-part" id="studio-results"><h3 data-rail-label="" data-rail-icon="work">運営と情報発信の規模</h3><p class="studio-period">2019年11月〜2025年12月、約6年間の累計。</p><ul class="studio-metrics"><li class="studio-metric"><strong class="studio-metric-value">2,000人以上</strong><span class="studio-metric-label">累計顧客数</span><small>重複を除く</small></li><li class="studio-metric"><strong class="studio-metric-value">約50万回</strong><span class="studio-metric-label">動画の累計再生数</span></li><li class="studio-metric"><strong class="studio-metric-value">約3名</strong><span class="studio-metric-label">インターン</span><small>ピーク時</small></li><li class="studio-metric"><strong class="studio-metric-value">約3.5億円</strong><span class="studio-metric-label">顧客からの累計受取額</span><small>約1,500万元・決済代行資金を含む</small></li><li class="studio-metric"><strong class="studio-metric-value studio-metric-value--long">約7,100万円超</strong><span class="studio-metric-label">累計粗利益</span><small>300万元超の参考換算</small></li></ul><div class="reading-detail studio-amounts" id="studio-amounts-detail"><div data-reading-heading>金額の内訳・参考レート</div><div class="reading-detail-body"><p>粗利益：ギフトカード購入費・チャージ実行原価を控除した金額。人件費・その他の運営費は控除前。</p><p>中国外貨取引センターが算出し、中国人民銀行が2026年10月15日に公表したレート（1人民元 ≈ 23.5449円）で概算。</p></div></div><div class="studio-reflection"><h4>AIを使った開発へ</h4><p>相談対応や運営を続ける中で、繰り返し出てくる困りごとを見つけ、対応の手順を整えてきた。この経験から、現場の課題を整理し、使える仕組みに落とし込むことに面白さを感じた。今はAIを活用したアプリや業務ツールの開発で、その関心を形にしている。</p></div></section><section class="case-part" id="studio-service"><div id="studio-service-detail" class="reading-detail"><div data-reading-heading><h3 data-rail-label="" data-rail-icon="work">提供した攻略情報と有料サービス</h3></div><div class="reading-detail-body"><p>攻略情報では、ゲームのルールと購入の選択肢を説明しました。有料サービスは、韓国ウォンでのチャージやゲーム内アイテムの購入代行、ゲーム内取引の保証サービス（取引ごとに手数料を受け取る）、新規プレイヤー向けの時間制の相談（1分単位で料金を設定）の三つです。創業者としてサービスを設計・運営し、直接提供する責任を担いながら、インターンにも業務を分担してもらいました。この三つのサービス全体で、重複を除く累計顧客数は2,000人以上です。</p></div></div></section><section class="case-part" id="studio-approach"><div id="studio-approach-detail" class="reading-detail"><div data-reading-heading><h3 data-rail-label="" data-rail-icon="work">期待値と費用を計算し、具体的な手順を提案する</h3></div><div class="reading-detail-body"><p>アイテムの獲得量や費用対効果を期待値などで計算し、購入するパックの組み合わせや利用手順を提案しました。同じゲーム内効果を得るための支出を抑えられるよう、成長パックの購入可能レベルと重複する区間、同じ予算で直接コインを買う場合とパックを組み合わせる場合の違い、スキルの効果と抽選・強化の費用を比較しました。何を得るために、いくら使い、どこから始めるかが分かる攻略案にまとめました。</p></div></div></section><section class="case-part" id="studio-delivery"><div id="studio-delivery-detail" class="reading-detail"><div data-reading-heading><h3 data-rail-label="" data-rail-icon="work">情報の制作・配信と継続的なサービス</h3></div><div class="reading-detail-body"><p>攻略画像、PDF、文章、動画の制作に参加し、運営期間中は攻略サイトもつくりました。攻略の更新情報を受け取るユーザーにまとめて配信し、相談、ゲーム内取引、支払い代行、その後の対応まで提供しました。サービスが増えるにつれて、問い合わせ対応の手順、役割分担、タスクの管理方法を整理し、ピーク時には約3名のインターンを雇用しました。</p></div></div></section><section class="case-part" id="studio-guides"><div id="studio-guides-detail" class="reading-detail"><div data-reading-heading><h3 data-rail-label="" data-rail-icon="work">当時の攻略資料</h3></div><div class="reading-detail-body"><p>運営期間中に使っていた攻略画像の例です。図中の価格や「価値」は、当時のゲーム内アイテムを比較するための金額です。</p><div class="guide-gallery"><figure class="guide-card" id="studio-guide-1"><figcaption><h4><a class="guide-original" href="assets/guides/guide-01-58502708.jpg" target="_blank" rel="noopener">ダイヤ成長パック：購入できるレベルと受け取り手順 <span aria-hidden="true">↗</span></a></h4><p>中国語圏のプレイヤー向けに、購入できるレベル、複数パックの対象レベルが重なる区間、報酬を受け取る順序を図にまとめました。どの段階で購入し、どう受け取るかを説明しています。</p></figcaption><a class="guide-image-link" href="assets/guides/guide-01-58502708.jpg" target="_blank" rel="noopener" aria-label="ダイヤ成長パック：購入レベルと受け取り方"><img src="assets/guides/guide-01-58502708.jpg" alt="ダイヤ成長パック：購入レベルと受け取り方" width="1251" height="1280" loading="lazy" decoding="async"></a></figure><figure class="guide-card" id="studio-guide-2"><figcaption><h4><a class="guide-original" href="assets/guides/guide-02-40fb69df.jpg" target="_blank" rel="noopener">獲得保証付きの抽選：アイテムの価値と抽選費用 <span aria-hidden="true">↗</span></a></h4><p>抽選の利用を検討する中国語圏のプレイヤー向けに、獲得できるアイテムの評価額と抽選費用を比べました。当時のゲーム内での価値を使い、支出に対して何が得られるかを説明しています。</p></figcaption><a class="guide-image-link" href="assets/guides/guide-02-40fb69df.jpg" target="_blank" rel="noopener" aria-label="獲得保証付きの抽選：アイテム価値と購入費の比較"><img src="assets/guides/guide-02-40fb69df.jpg" alt="獲得保証付きの抽選：アイテム価値と購入費の比較" width="1009" height="1280" loading="lazy" decoding="async"></a></figure><figure class="guide-card" id="studio-guide-3"><figcaption><h4><a class="guide-original" href="assets/guides/guide-03-e98b9a19.jpg" target="_blank" rel="noopener">同じ予算で、コインの購入方法を比べる <span aria-hidden="true">↗</span></a></h4><p>コインを直接購入する場合と、パックや抽選を組み合わせる場合を、同じ予算で比較しました。必要な費用と獲得量を整理し、中国語圏のプレイヤーに購入の順序と組み合わせを提案しています。</p></figcaption><a class="guide-image-link" href="assets/guides/guide-03-e98b9a19.jpg" target="_blank" rel="noopener" aria-label="同じ予算で得られるコイン量の比較"><img src="assets/guides/guide-03-e98b9a19.jpg" alt="同じ予算で得られるコイン量の比較" width="963" height="1280" loading="lazy" decoding="async"></a></figure><figure class="guide-card" id="studio-guide-4"><figcaption><h4><a class="guide-original" href="assets/guides/guide-04-6fd97c62.jpg" target="_blank" rel="noopener">共通コアスキル：効果と抽選・強化の費用 <span aria-hidden="true">↗</span></a></h4><p>中国語圏のプレイヤー向けに、共通コアスキルの性能と、抽選・強化に必要な費用をまとめました。効果と支出を比べ、ゲーム内の資源と予算をどう使うか提案しています。</p></figcaption><a class="guide-image-link" href="assets/guides/guide-04-6fd97c62.jpg" target="_blank" rel="noopener" aria-label="共通コアスキルの効果と強化・抽選コスト"><img src="assets/guides/guide-04-6fd97c62.jpg" alt="共通コアスキルの効果と強化・抽選コスト" width="589" height="1280" loading="lazy" decoding="async"></a></figure></div></div></div></section></div></article>
@@ -192,6 +229,17 @@ const JOBS = [
 
   { id:'model-cost', mark:'⚙', tint:'#f5f5f7', tone:'#424245', paper:'#ffffff' },
   { id:'source-evidence', mark:'🔎', tint:'#f5f5f7', tone:'#424245', paper:'#ffffff' },
+  { id:'search-source', mark:'🧭', tint:'#f5f5f7', tone:'#424245', paper:'#ffffff' },
+  { id:'staged-release', mark:'📅', tint:'#f5f5f7', tone:'#424245', paper:'#ffffff' },
+  { id:'new-domain', mark:'🧱', tint:'#f5f5f7', tone:'#424245', paper:'#ffffff',
+    figure: t => `<div class="ui-bar"><span class="ui-title">${t['new-domain.d.title']}</span></div>
+      <div class="layers">
+        <div class="layer"><span class="layer-n">1</span><span>${t['new-domain.d.s1']}</span></div>
+        <div class="layer"><span class="layer-n">2</span><span>${t['new-domain.d.s2']}</span></div>
+        <div class="layer"><span class="layer-n">3</span><span>${t['new-domain.d.s3']}</span></div>
+        <div class="layer"><span class="layer-n">4</span><span>${t['new-domain.d.s4']}</span></div>
+        <div class="ui-note">${t['new-domain.d.note']}</div>
+      </div>` },
   { id:'m4', mark:'🧹', tint:'#f5f5f7', tone:'#424245', paper:'#ffffff',
     figure: t => `<div class="ui-bar"><span class="ui-title">${t['m4.d.title']}</span></div>
       <div class="layers">
@@ -258,7 +306,7 @@ const T = {
     "m1.f4": "保存",
     "m2.title": "验证修改效果，检查对其他数据的影响",
     "m2.sub": "用相同样本比较修改前后",
-    "m2.desc": "修正数据时，我也会检查对原本正确数据的影响。统一比较样本与判断标准，观察修改前后的变化，分别统计修正成功的结果和新产生的错误，再判断是否需要继续调整。",
+    "m2.desc": "修正数据时，我也会检查对原本正确数据的影响。统一比较样本与判断标准，观察修改前后的变化；遇到需要排除网页变动或模型随机波动的场景，我会用保存下来的同一批数百家企业原始网页对新代码连续重跑两遍，以两次都稳定输出的结果衡量真实改进。分别统计修正成功的结果和新产生的错误，再判断是否需要继续调整。",
     "m2.d.title": "比较修改前后的结果",
     "m2.d.before": "修改前",
     "m2.d.after": "修改后",
@@ -281,7 +329,7 @@ const T = {
     "m4.d.l3": "核查并修正已有数据（dry-run → 生产执行 → 结果核验）",
     "m4.d.note": "再次核实修正结果",
     "method.title": "与 AI 协作调查和开发",
-    "method.body": "我借助 Claude 开发，将工作分为九个步骤：①我确定问题与目标，②请 AI 调查，③我判断调查结果是否合理，④请 AI 编写代码方案，⑤我检查疑点和高风险部分，⑥调整修正方案并创建 PR，⑦将验收标准写入 Markdown 文件（.md），⑧合并后按标准验证，⑨在 PR 评论中记录结果。我也会请未读取此前讨论内容的 AI 代理寻找反例、进行审查。工作中，我注重明确问题、选择方案，并验证结果是否符合实际业务需要。",
+    "method.body": "我借助 Claude 开发，将工作分为九个步骤：①我确定问题与目标，②请 AI 调查，③我判断调查结果是否合理，④请 AI 编写代码方案，⑤我检查疑点和高风险部分，⑥调整修正方案并创建 PR，⑦将验收标准写入 Markdown 文件（.md），⑧合并后按标准验证，⑨在 PR 评论中记录结果。代码写完后，我会开启不带前文讨论的新会话专门挑刺实际代码改动，并提前与触碰同一位置的同事在途 PR 试合并以防冲突；技术方案与重要说明发出前，也会按企划与开发等不同读者分块置顶、配上具体例子与图解，并从无背景读者的视角测试能否一遍读懂。在参与 120+ 次同事 PR 代码审查时，我同样结合本地复现与只读数据核查，多次在合并前拦下「人工判为不合格的记录被晚到的自动合格分覆盖」等隐蔽缺陷。",
     "footer.left": "© 2026 楊 天楽",
     "footer.right": "通过 GitHub Pages 发布",
     "meta.title": "工作实践 — 楊 天楽",
@@ -295,7 +343,7 @@ const T = {
     "resume.button": "简历",
     "m6.title": "将重复的数据修正整理为可复用的处理程序",
     "m6.sub": "修正已有数据、处理问题来源、持续改进",
-    "m6.desc": "为处理反复出现的数据错误，我将修正逻辑整理为可复用的 transform。先通过 dry-run 核查并备份，再在生产环境执行，最后验证结果。同时按相同原则创建生产数据流程的修正 PR，减少错误产生。1.5 个月约 180 小时内，解决了 38 项数据修正任务。",
+    "m6.desc": "为高效治理反复出现的生产数据问题，我将修复逻辑沉淀为可复用的 transform：先经 dry-run 核对差异并完成备份，再亲自在生产环境执行并核验结果；同时向源头生成流程提交修正 PR 以防复发。包括将批量修复工具扩展至多标签字段、在新规则上线次日主动巡检生产日志并当天补齐企业更名边界处理在内，约 8 个月累计推进解决 70+ 项数据质量与底座课题。",
     "lead.card": "本页介绍我的工作方式。关于如何把数据修正方法做成工具，并用于改进生产数据流程，另一篇案例有详细说明。",
     "lead.link": "查看最具挑战的开发经历",
     "challenge.button": "最具挑战的开发经历",
@@ -304,31 +352,50 @@ const T = {
     "m6.d.b": "创建生产数据流程的修正 PR",
     "m6.d.c": "在下一批次复用并验证结果",
     "m6.d.note": "只读检查 → dry-run → 备份 → 生产执行 → 结果核验",
-    "baseconnect.lead": "在 Baseconnect 实习期间，我参与企业信息抽取与数据质量改进，调查网页和 PDF 信息转为结构化数据的过程，定位抽取遗漏、误抽取和数据错误的原因，推进生成流程的修正与验证。3 个月内，我创建的 190 个 PR 经同事审查后合并。在这些工作中，特定数据项的精度由 40% 多提高至 85%，覆盖率由 30% 多提高至 75%。",
+    "baseconnect.lead": "作为 Baseconnect 的 AI 工程实习生，我的职责覆盖企业数据抽取与质量治理，以及从零搭建新业务数据域的后端存储与同步底座。通过追查网页与 PDF 结构化过程中的误抽和漏抓并持续改造生成流程，我将负责的一项企业数据抽取精度从 40% 多提升至 85%、覆盖率从 30% 多提升至 75%。在此基础上，相继落地大批量数据的低成本筛查、外部搜索源切换降本提召回、数百万条数据的按月集中发布；近期更从 0 到 1 设计并上线了新业务数据域的关系数据库（十余张表）、四类写入接口、人工锁定保护与下游数仓同步初版。约 8 个月内创建的近 300 个 PR 经审查合并，参与 120+ 次同事 PR 审查，累计推进解决 70+ 项工程与数据课题。",
     "holly.title": "让酒店库存与价格管理落实销售人员的定价策略",
     "holly.role": "<strong>Holly Travel（和旅）｜2017 年 12 月—2021 年 12 月｜CEO 助理（业务改进与开发协调）</strong>",
     "holly.body": "<section class=\"case-part\" id=\"holly-context\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">酒店库存与价格管理系统</h3><p>Holly Travel 从事 B2B 酒店预订与销售，通过连接酒店、供应商和销售渠道的系统，管理客房信息、库存与价格。</p><p>销售人员根据市场情况，按房型和入住日期调整库存价格。系统旨在把销售人员的定价策略应用到日常销售中，提高库存收益。</p><p>供应商与销售渠道通过 API 对接，销售人员在管理界面设定调价规则后，由系统自动应用。销售渠道包括在线旅游平台和设有门店的旅行社。</p></section><section class=\"case-part\" id=\"holly-role\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">观察实际操作，整理界面方案与需求</h3><p>作为 CEO 直属助理，我负责梳理业务需求和协调开发，观察调价人员的实际操作，整理所需功能。与约 5～10 名开发成员确认可实现范围和难点，再向业务侧说明。结合双方意见，形成兼顾使用便利与开发可行性的界面方案，制作演示与需求文档。</p></section><section class=\"case-part\" id=\"holly-tradeoff\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">一次方案选择：先核对账单，经财务确认后导入</h3><p>财务希望将酒店账单全自动导入内部系统的应付账款。我结合成本、工期和精度与开发侧协调，确定先匹配信息、由财务核对结果后再导入的方案。该功能已投入生产使用，在可行范围内自动化，同时保留财务的最终判断。</p></section><section class=\"case-part\" id=\"holly-approach\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">推进开发，整理其他业务需求</h3><p>我结合甘特图、任务依赖、工时与成本、成员可投入时间跟进进度。遇到阻碍时，先梳理限制，再比较能达到同一业务目标的替代方案，并持续参与测试、修正、用户培训和使用反馈。</p><p>也参与了旅游产品销售与分销系统、内部财务管理系统，以及按考核结果计算奖金的系统需求梳理。</p><p>我还根据一线工作需要整理面试问题和评价标准，参与考核、面试与新人培训。</p></section>",
     "studio.title": "为 MapleStory M 韩服的中文玩家提供攻略与服务",
     "studio.role": "<strong>Studio Keya_cc｜2019 年 11 月—2025 年 12 月｜创办与运营</strong>",
     "studio.body": "<section class=\"case-part\" id=\"studio-context\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">中文玩家遇到的困难</h3><p>MapleStory M 韩服的中文玩家，既面临支付问题，也需要理解韩语资料和复杂活动规则、合理分配预算。我用中文整理每次更新的内容、参与方式和预算建议。</p></section><section class=\"case-part\" id=\"studio-service\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">攻略内容与收费服务</h3><p>攻略内容说明游戏规则与购买选择。收费服务包括三类：韩元充值及游戏内物品代购、按笔收取手续费的游戏内交易担保，以及面向新玩家、按分钟计费的咨询。作为创办人，我设计并运营服务，承担直接交付责任，也安排实习生分担工作。这三类服务累计覆盖 2,000 名以上客户（去重）。</p></section><section class=\"case-part\" id=\"studio-approach\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">计算期望与成本，给出具体操作建议</h3><p>我通过数学期望等方法计算物品获取量与投入产出，建议礼包组合和使用步骤。为降低获得同等游戏效果的支出，比较成长礼包的可购买等级与重叠区间、同一预算下直接买币和组合礼包的差别，以及技能效果与抽取、强化成本。最终整理成具体攻略，说明想得到什么、需要多少预算、应从哪里开始。</p></section><section class=\"case-part\" id=\"studio-delivery\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">制作和分发内容，持续提供服务</h3><p>我参与制作攻略图片、PDF、文章与视频，运营期间也搭建过攻略网站，向订阅攻略更新的用户批量分发信息，并提供咨询、游戏内交易、支付协助和后续服务。随着业务增多，我整理咨询处理流程、分工和任务管理方式，高峰期雇用了约 3 名实习生。</p></section><section class=\"case-part\" id=\"studio-guides\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">当时使用的攻略资料</h3><p>以下为运营期间使用过的攻略图片。图中的价格和“价值”是当时用于比较游戏内物品的金额。</p><div class=\"guide-gallery\"><figure class=\"guide-card\" id=\"studio-guide-1\"><figcaption><h4><a class=\"guide-original\" href=\"assets/guides/guide-01-58502708.jpg\" target=\"_blank\" rel=\"noopener\">钻石成长礼包：购买等级与领取步骤 <span aria-hidden=\"true\">↗</span></a></h4><p>面向中文玩家，图示可购买等级、多个礼包适用等级的重叠区间与奖励领取顺序，说明在哪个阶段购买、如何领取。</p></figcaption><a class=\"guide-image-link\" href=\"assets/guides/guide-01-58502708.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"钻石成长礼包：购买等级与领取步骤\"><img src=\"assets/guides/guide-01-58502708.jpg\" alt=\"钻石成长礼包：购买等级与领取步骤\" width=\"1251\" height=\"1280\" loading=\"lazy\" decoding=\"async\"></a></figure><figure class=\"guide-card\" id=\"studio-guide-2\"><figcaption><h4><a class=\"guide-original\" href=\"assets/guides/guide-02-40fb69df.jpg\" target=\"_blank\" rel=\"noopener\">保底抽取：物品价值与抽取成本 <span aria-hidden=\"true\">↗</span></a></h4><p>面向考虑参与抽取的中文玩家，比较可获得物品的估值与抽取成本，用当时游戏内的价值说明各项支出能换来什么。</p></figcaption><a class=\"guide-image-link\" href=\"assets/guides/guide-02-40fb69df.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"保底抽取：物品价值与购买成本比较\"><img src=\"assets/guides/guide-02-40fb69df.jpg\" alt=\"保底抽取：物品价值与购买成本比较\" width=\"1009\" height=\"1280\" loading=\"lazy\" decoding=\"async\"></a></figure><figure class=\"guide-card\" id=\"studio-guide-3\"><figcaption><h4><a class=\"guide-original\" href=\"assets/guides/guide-03-e98b9a19.jpg\" target=\"_blank\" rel=\"noopener\">同一预算下，比较不同买币方式 <span aria-hidden=\"true\">↗</span></a></h4><p>在相同预算下，比较直接买币与组合礼包、抽取等方式，整理成本与获取量，为中文玩家建议购买顺序和组合。</p></figcaption><a class=\"guide-image-link\" href=\"assets/guides/guide-03-e98b9a19.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"同一预算下的金币获取量比较\"><img src=\"assets/guides/guide-03-e98b9a19.jpg\" alt=\"同一预算下的金币获取量比较\" width=\"963\" height=\"1280\" loading=\"lazy\" decoding=\"async\"></a></figure><figure class=\"guide-card\" id=\"studio-guide-4\"><figcaption><h4><a class=\"guide-original\" href=\"assets/guides/guide-04-6fd97c62.jpg\" target=\"_blank\" rel=\"noopener\">通用核心技能：效果、抽取与强化成本 <span aria-hidden=\"true\">↗</span></a></h4><p>为中文玩家整理通用核心技能的性能，以及抽取和强化所需成本，比较效果与支出，建议如何使用游戏资源和预算。</p></figcaption><a class=\"guide-image-link\" href=\"assets/guides/guide-04-6fd97c62.jpg\" target=\"_blank\" rel=\"noopener\" aria-label=\"通用核心技能的效果与强化、抽取成本\"><img src=\"assets/guides/guide-04-6fd97c62.jpg\" alt=\"通用核心技能的效果与强化、抽取成本\" width=\"589\" height=\"1280\" loading=\"lazy\" decoding=\"async\"></a></figure></div></section><section class=\"case-part\" id=\"studio-results\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">运营与内容传播规模</h3><p class=\"studio-period\">2019年11月至2025年12月，约6年的累计数。</p><ul class=\"studio-metrics\"><li class=\"studio-metric\"><strong class=\"studio-metric-value\">2,000人以上</strong><span class=\"studio-metric-label\">累计客户数</span><small>已去重</small></li><li class=\"studio-metric\"><strong class=\"studio-metric-value\">约50万次</strong><span class=\"studio-metric-label\">视频累计播放量</span></li><li class=\"studio-metric\"><strong class=\"studio-metric-value\">约3人</strong><span class=\"studio-metric-label\">实习生</span><small>运营高峰期</small></li><li class=\"studio-metric\"><strong class=\"studio-metric-value\">约1,500万元</strong><span class=\"studio-metric-label\">累计经手客户款项</span><small>人民币・含代客户支付的资金</small></li><li class=\"studio-metric\"><strong class=\"studio-metric-value\">超300万元</strong><span class=\"studio-metric-label\">累计毛利</span><small>人民币</small></li></ul><div class=\"reading-detail studio-amounts\" id=\"studio-amounts-detail\"><div data-reading-heading>金额口径</div><div class=\"reading-detail-body\"><p>毛利已扣除礼品卡购买成本和充值履约成本；人工及其他运营费用在此之后计入。</p><p>本页金额均为人民币。</p></div></div><div class=\"studio-reflection\"><h4>从运营经验到AI开发</h4><p>在持续处理客户咨询和日常运营的过程中，我发现反复出现的问题，并逐步整理出应对流程。这段经历让我对梳理实际问题、建立可行的解决机制产生了兴趣。现在，我通过 AI 辅助开发应用和业务工具，将这份兴趣付诸实践。</p></div></section>",
-    "examples.title": "190 个 PR 背后的三个修正案例",
+    "examples.title": "PR 数量背后的三个修正案例",
     "example.pdf": "PDF 文字重复：通过字符坐标定位原因，让正常页面跳过额外处理，并验证边界条件。",
     "example.clean": "有效页面被误删：追查处理流程，定位预处理规则的误判，核实抽取结果已恢复，并检查是否产生新错误。",
     "example.source": "来源信息缺失：检查数据生成端与接收端，恢复来源可追溯性，并增加接收时的检查。",
-    "metric.scope": "2026 年 6 月初至 9 月初，我结合人工工作和 AI 协助，改进我负责的一个仍在开发、优化中的数据项。这段期间，该项精度由 40% 多变为 85%，覆盖率由 30% 多变为 75%。",
-    "metric.formula": "精度＝正确抽取条目数 ÷ 抽取条目总数；覆盖率＝抽取条目总数 ÷ 标准答案集中的条目数。",
     "job.body": "在自己的求职中，也用出处与进度记录来组织工作。",
     "job.link_label": "查看资料与进度管理案例",
     "model-cost.title": "用低成本 LLM 做批量初筛",
     "model-cost.sub": "规则缩小范围 · 标注样本检验精度",
     "model-cost.desc": "批量核对网页信息时，全量调用付费模型成本很高。只靠低成本模型判断，也容易把正确记录混入待修正名单。目标是让高置信待修正名单里至少 95% 确实需要修正，同时减少付费调用。",
-    "model-cost.action": "我参与把规则筛查与低成本模型的两道判断结合，只有多项条件相符才进入高置信候选。先对照已人工判定的样本，再用新样本单独验收。边界记录另行复核。",
-    "model-cost.result": "通过验收的候选可用低成本流程完成筛查，把付费模型留给疑难案例，显著减少了付费调用。",
+    "model-cost.action": "我将明确规则筛选与免额外计费的轻量模型两道判断结合，只有多项条件一致才列入高把握候选。在找回前期被清空的缺失记录时，也先复用历史变更记录与既有核对结果；上线前安排不带前文背景的独立复核挑刺，发现「同地址且简称相同可能挂错同楼另一家公司」的隐患后，及时收紧条件并主动撤回已写入的边界记录。",
+    "model-cost.result": "经屏蔽原结论的新样本核验超过 95% 的准确率目标后，用这套流程完成了存量数据的全量筛查与缺失记录找回，全程未消耗外部付费大模型调用与付费搜索额度，只把疑难边界留作单独复核。",
     "source-evidence.title": "用多来源证据找回遗漏的记录",
     "source-evidence.sub": "交叉核对 · 按证据强弱评分",
     "source-evidence.desc": "网页上的线索常常缺了一部分。仅采用单个来源就能确认的记录，会漏掉一些真实信息。",
     "source-evidence.action": "我会先保留有待核实的线索，把它们和独立来源的内容、时间及一致性一起检查。按证据强弱综合评分，达到采用标准再保留，冲突或证据不足的记录留待复核。",
-    "source-evidence.result": "有多项证据支持的记录得以保留，扩大了覆盖范围，同时维持了精度要求。"
+    "source-evidence.result": "有多项证据支持的记录得以保留，扩大了覆盖范围，同时维持了精度要求。",
+    "search-source.title": "怀疑模型不够强之前，先验证上游搜索结果稳不稳定",
+    "search-source.sub": "用同条件重复实验查清漏抓根因，同时降低检索单价并提高找回率",
+    "search-source.desc": "自动搜寻目标网页时约有一成漏抓，起初容易想到是不是负责判断的模型能力不够、要不要换成更贵的大模型；而团队在评估改用另一家外部搜索接口时，又担心新接口不返回搜索页附带的特殊信息栏会导致大量漏采。",
+    "search-source.action": "我用同一批检索词间隔很短时间重复测试，发现被模型误判拒掉的其实极少，真正原因是原外部搜索接口每次返回的结果摇摆很大。随后我统计全库数据，核实真正只靠那个特殊信息栏才能拿到数据的比例不足 1%，打消了迁移顾虑，完成了搜索接口切换及名称写法差异、跳转链接校验。",
+    "search-source.result": "不用升级高价大模型，就把外部检索单价降到了原来的约三分之一，同时显著提高了随机抽样样本的找回率。",
+    "staged-release.title": "兼顾下游更新约定与数据鲜度的按月集中发布与峰值限流",
+    "staged-release.sub": "未变记录每日刷新确认日 · 变动值暂存集中发布 · 跨年百万级峰值按日限流",
+    "staged-release.desc": "一项数百万条规模的巡查数据原先每晚查完就直接改写主表，导致每月连续十多天零散推送给外部接口，不符合使用方按月集中更新的预期。但如果巡查期间直接关掉同步，绝大多数数值没变的记录就无法每天刷新「最后确认日期」；而每年跨年数百万条同时进入待更新状态时，一次性放出又会挤爆下游。",
+    "staged-release.action": "我摸清全部写入通道和四个下游系统的使用约定后，设计并实现了「数值未变时照常每天刷新确认日期，数值变化时先暂存、每月固定日集中写入发布，跨年大量更新时按单日上限分天平滑释放」的机制。",
+    "staged-release.result": "在保持日常确认日期新鲜度的同时，让外部接口按月平稳接收更新，并控制住了跨年高峰对下游系统的冲击。",
+    "new-domain.title": "从零建库：独立设计并上线新业务数据域的关系表、四类写入接口与数仓同步底座",
+    "new-domain.sub": "十余张关系表建模与精简 · 兼顾 AI 重跑防重与人工精修锁定 · 数千条真实样本沙盒重放 · 企划侧一键导出工具",
+    "new-domain.desc": "近期我的职责从既有管线治理延伸至「从零建库」——为一套全新的企业业务数据域设计并落地核心后端存储与分发底座。该领域同时包含多层级分类、动态属性、多选字典、系列继承关系、企业级公共信息与导入案例等多维结构；加上上游大模型重新抽取时标识名称容易摇摆，且数据源头由非工程背景的企划同事直接运营并伴随人工精修，架构设计必须同时解决三个核心痛点：在数据库入口拦截非法组合、杜绝重跑重复建档或自动批处理冲掉人工精修成果、让非工程同事零门槛完成数据灌入。",
+    "new-domain.action": "① 从零表结构建模与主动瘦身：设计十余张关系数据库表、枚举与完整性约束，从根源阻断非法类型组合；并在实现中主动复盘初版方案，合并精简跨表重复的管理状态列，配套完成 S3 主数据字典批处理导入。② 四类写入接口、人工锁定防覆盖与事务内数仓同步：实现面向主体、系列、企业级公共值与案例的四类写入 API 及服务账号鉴权；通过型号与规范化名称机械生成稳定核对键防止重复发号，加入并发排队控制及「列级＋单元格级人工锁定保护」，并在保存事务内实时计算有效采用值与最后确认日、剔除内部原文列后同步至下游数据仓库 S3。③ 数千条真实样本本地重放与跨团队工具交付：提审前在本地搭建与生产一致的数据库沙盒，灌入数千条真实企业请求完成全链路预演，验证零失败及二次重送 100% 幂等无脏写；同时替企划同事编写零第三方依赖的一键导出写入脚本，并按企划与研发两类读者分块编写带具体业务例子和流程图的规格文档。",
+    "new-domain.result": "涵盖数据库迁移、主数据字典导入、四类写入接口、人工锁定保护与下游数仓同步的一组叠栈 PR 全部通过代码审查并合并，顺利完成初版生产环境部署上线，企划团队可直接通过配套工具向新底座灌入和运营业务数据。",
+    "new-domain.d.title": "从零构建的新业务数据域写入、防覆盖保护与数仓同步架构",
+    "new-domain.d.s1": "上游抽取结果 ＋ 企划侧一键导出工具",
+    "new-domain.d.s2": "四类写入 API（稳定键防重 · 并发控制 · 列/单元格人工锁定保护）",
+    "new-domain.d.s3": "十余张关系表 ＋ 主数据字典（数据库约束拦截非法组合）",
+    "new-domain.d.s4": "保存事务内计算有效值与确认日 → 实时同步下游数据仓库（S3）",
+    "new-domain.d.note": "上线前在本地同构数据库重放数千条真实请求，验证 0 报错与二次重送 100% 幂等"
   },
   "en": {
     "back": "Back",
@@ -343,7 +410,7 @@ const T = {
     "m1.f4": "Store",
     "m2.title": "Check what changed and how it affects other data",
     "m2.sub": "Compare the same samples before and after a change",
-    "m2.desc": "When correcting data, I also check how the change affects records that were already correct. I use the same samples and assessment criteria before and after the change, count both the results that improved and any newly introduced errors, and decide whether another adjustment is needed.",
+    "m2.desc": "When correcting data, I also check how the change affects records that were already correct. I use the same samples and assessment criteria before and after the change; when live pages shift or model outputs fluctuate, I run the updated code twice in a row against the same saved pages from hundreds of companies and measure genuine improvement on the outputs that appear consistently across both runs. Counting both improved results and any newly introduced errors shows whether further tuning is needed.",
     "m2.d.title": "Compare results before and after",
     "m2.d.before": "Before",
     "m2.d.after": "After",
@@ -366,7 +433,7 @@ const T = {
     "m4.d.l3": "Check and correct existing data: dry run → run in production → verify results",
     "m4.d.note": "Check the corrected results again",
     "method.title": "Investigating and developing with AI",
-    "method.body": "I use Claude to help with development and organize the work into nine steps: 1. I define the problem and goal. 2. I ask AI to investigate. 3. I assess the findings. 4. I ask AI to propose code. 5. I review concerns and high-risk areas. 6. I refine the proposed fix and create a PR. 7. I write acceptance criteria in a Markdown (.md) file. 8. I verify the result against those criteria after the PR is merged. 9. I record the findings in PR comments. I also ask agents with no access to the earlier discussion to look for counterexamples and review the approach. My priorities are to define the problem clearly, choose a suitable approach, and check that the result meets the practical need.",
+    "method.body": "I use Claude to help with development and organize the work into nine steps: 1. I define the problem and goal. 2. I ask AI to investigate. 3. I assess the findings. 4. I ask AI to propose code. 5. I review concerns and high-risk areas. 6. I refine the proposed fix and create a PR. 7. I write acceptance criteria in a Markdown (.md) file. 8. I verify the result against those criteria after the PR is merged. 9. I record the findings in PR comments. Once code is written, I open a fresh session with no prior chat context to critique the actual diff and test-merge against colleagues’ open PRs touching the same area; before sharing design specs or important reports, I also group key points by reader role with concrete examples and diagrams, testing whether someone without project background can follow them on the first read. Across 120+ reviews of colleagues’ PRs, I likewise pair local reproduction with read-only database checks to catch subtle pre-merge bugs—such as delayed automated pass scores overwriting records already rejected by human reviewers.",
     "footer.left": "© 2026 Yo Tenra",
     "footer.right": "Hosted on GitHub Pages",
     "meta.title": "How I approach my work — Yo Tenra",
@@ -380,7 +447,7 @@ const T = {
     "resume.button": "Résumé",
     "m6.title": "Make recurring data corrections reusable",
     "m6.sub": "Correct existing data, revisit the source, and improve the method",
-    "m6.desc": "I turned recurring data corrections into reusable transformations. I check the changes in a dry run, back up the data, run the correction in production, and verify the results. I also create PRs that apply the same fixes to the production pipeline to reduce recurring errors. Over 1.5 months, about 180 working hours, I resolved 38 data correction tasks.",
+    "m6.desc": "I turn recurring production data corrections into reusable transformations—verifying diffs in dry runs, backing up data, executing in production, and checking results afterward, while submitting matching PRs to the upstream pipeline so errors stop recurring. Across about eight months I have carried 70+ data quality and infrastructure tasks forward, including extending batch repair tools to multi-label fields and auditing day-one production logs after releases to handle edge cases like newly renamed companies on the same day.",
     "lead.card": "This page introduces how I work. A separate page explains how I turned data corrections into reusable tools and used them to improve the production pipeline.",
     "lead.link": "Read the development story",
     "challenge.button": "My toughest development project",
@@ -389,7 +456,7 @@ const T = {
     "m6.d.b": "Create PRs to fix the production pipeline",
     "m6.d.c": "Reuse in the next batch and check the results",
     "m6.d.note": "Read-only checks → dry run → backup → run in production → verify results",
-    "baseconnect.lead": "As a Baseconnect intern, I work on company data extraction and quality. I investigate how information from websites and PDFs becomes structured data, identify the causes of missing or incorrect extractions and data errors, and revise and verify the production pipeline. Over three months, I authored 190 PRs that were reviewed by colleagues and merged. During this work, precision for one data field rose from the 40% range to 85%, while its coverage rose from the 30% range to 75%.",
+    "baseconnect.lead": "As an AI Engineering Intern at Baseconnect, I work across company data extraction, quality engineering, and 0-to-1 backend infrastructure for new data domains. By tracing false positives and missed records across web and PDF pipelines, I lifted precision on an assigned company data field from the 40% range to 85% and coverage from the 30% range to 75%. Beyond pipeline fixes, I have shipped low-cost bulk verification, an upstream search-API migration, monthly staged releases for multi-million-row updates, and most recently the initial production database (over a dozen relational tables), four write APIs, manual-lock protection, and warehouse sync for a new business data domain. Over about eight months, nearly 300 PRs I authored were merged after peer review, alongside 120+ peer PR reviews and 70+ resolved data and engineering tasks.",
     "holly.title": "A hotel inventory and pricing system that puts sales strategies into practice",
     "holly.role": "<strong>Holly Travel (和旅) | December 2017–December 2021 | Assistant to the CEO (Business Systems &amp; Development Coordination)</strong>",
     "holly.body": "<section class=\"case-part\" id=\"holly-context\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">Managing hotel inventory and prices</h3><p>Holly Travel operated a B2B hotel booking and distribution business. Its system connected hotels and suppliers with sales channels, managing room information, inventory, and prices.</p><p>Sales staff adjusted prices for available rooms and stay dates as market conditions changed. The system put their pricing strategies into daily use, with the aim of improving returns on that inventory.</p><p>Suppliers and sales channels were connected through APIs. Staff configured pricing rules in the management screen, and the system applied them automatically. Sales channels included online travel platforms and travel agencies with physical branches.</p></section><section class=\"case-part\" id=\"holly-role\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">Observe the work and turn it into screen designs and requirements</h3><p>As a direct assistant to the CEO, I organized business requirements and coordinated development. I observed staff as they adjusted prices and identified the functions they needed. I worked with about 5–10 developers to clarify feasibility and implementation difficulty, then explained the achievable scope to the business team. In discussion with both sides, I developed a screen proposal that staff could use and developers could deliver, and created a demo and requirements documents.</p></section><section class=\"case-part\" id=\"holly-tradeoff\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">A decision: match invoices, then have finance review before import</h3><p>Finance wanted hotel invoice information imported into the internal accounts-payable system automatically. I discussed the options with developers, weighing cost, delivery time, and accuracy. We settled on matching the information first, then asking finance staff to review the results before import. The feature was put into production, automating the feasible parts while leaving the final review to finance.</p></section><section class=\"case-part\" id=\"holly-approach\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">Coordinate delivery and define requirements for other systems</h3><p>I tracked progress using Gantt charts, task dependencies, effort and costs, and team members’ availability. When work stalled, I clarified the constraints and compared alternatives that could meet the same business goal. I stayed involved through testing, fixes, user training, and feedback after use.</p><p>I also contributed requirements for travel product sales and distribution, internal financial management, and performance-based bonus calculation systems.</p><p>I helped turn day-to-day job requirements into interview questions and assessment criteria, and took part in assessments, interviews, and new staff training.</p></section>",
@@ -400,20 +467,39 @@ const T = {
     "example.pdf": "Repeated characters in PDFs: I checked character coordinates to find the cause, skipped the extra processing on ordinary pages, and tested edge cases.",
     "example.clean": "Valid pages removed during preprocessing: I traced an incorrect rule through the pipeline, confirmed that extraction was restored, and checked for new errors.",
     "example.source": "Missing source information: I investigated both the generating and receiving steps, made sources traceable, and added checks when data was received.",
-    "metric.scope": "From early June to early September 2026, I combined manual work and AI assistance to improve a data field I was responsible for that was still under development. During this period, its precision rose from the 40% range to 85%, and its coverage from the 30% range to 75%.",
-    "metric.formula": "Precision = correctly extracted entries ÷ all extracted entries. Coverage = all extracted entries ÷ entries in the ground-truth data.",
     "job.body": "I also use source and progress records to manage my own job search.",
     "job.link_label": "See how I manage materials and progress",
     "model-cost.title": "Screen records in bulk with a lower-cost model",
     "model-cost.sub": "Rule-based filtering and validation against human-labeled examples",
     "model-cost.desc": "Checking every record with a paid model would have been costly. A lower-cost model on its own could flag records that were already correct. We aimed to reduce paid model use and reach 95% precision among the records flagged with high confidence as needing correction.",
-    "model-cost.action": "I helped combine rule-based filtering with two checks using a lower-cost model. Multiple checks had to agree before a record received a high-confidence flag. We compared the results with human judgments on one set of examples, then validated the process on a separate sample. Ambiguous cases were set aside for separate review.",
-    "model-cost.result": "The lower-cost workflow handled the screening for candidates that met the validation criteria. This substantially reduced paid model use and kept paid review available for harder cases.",
+    "model-cost.action": "I combined clear rule filters with two independent questions answered by an in-house lightweight model, flagging records only when every check agreed. When recovering missing records that had been cleared earlier, I likewise reused historical change logs and prior review tables first; after an independent fresh-context audit spotted a risk of confusing different companies with similar names at the same building address, I tightened the matching rule and proactively rolled back borderline rows already written.",
+    "model-cost.result": "After blind checks on fresh samples cleared our 95%+ precision target, the workflow completed full-scale screening and missing-record recovery without spending external paid-model calls or paid search quota, reserving manual or paid review strictly for ambiguous edge cases.",
     "source-evidence.title": "Recover missed records with evidence from multiple sources",
     "source-evidence.sub": "Cross-check independent sources and score records by evidence strength",
     "source-evidence.desc": "Web sources often provide only part of the information needed to verify a record. Requiring confirmation from a single source can leave valid records out.",
     "source-evidence.action": "I kept tentative leads open while I compared the details and dates across independent sources. I scored each record by the strength and consistency of the evidence and accepted records that met the threshold. I set aside records with conflicting or incomplete evidence for further review.",
-    "source-evidence.result": "This brought more well-supported records into the dataset while keeping the same precision requirement."
+    "source-evidence.result": "This brought more well-supported records into the dataset while keeping the same precision requirement.",
+    "search-source.title": "Check upstream search stability before blaming the model",
+    "search-source.sub": "Isolate the cause with repeated queries, cutting search cost while lifting recall",
+    "search-source.desc": "When an automated discovery step missed roughly one in ten target pages, an obvious suspect was model capability—whether we needed a larger, pricier LLM. At the same time, switching to another external search API raised concerns because it omitted a special info card returned by the old provider.",
+    "search-source.action": "By running identical queries repeatedly at short intervals, I found that model rejections were rare; instead, the existing search API itself returned inconsistent results from run to run. I then measured across the full database that fewer than 1% of records relied solely on that special info card, giving the team solid evidence to switch search providers while adding handling for name spelling variants and redirect links.",
+    "search-source.result": "Without upgrading to a more expensive LLM, per-query search cost dropped to roughly one-third while recall on random samples rose substantially.",
+    "staged-release.title": "Monthly staged releases and peak rate-limiting without losing daily freshness",
+    "staged-release.sub": "Keep daily verification timestamps for unchanged rows while batching updates and smoothing annual spikes",
+    "staged-release.desc": "A multi-million-record crawl previously overwrote the main table every night, trickling updates into external APIs over ten-plus days each month rather than arriving in a clean monthly batch. Simply pausing sync during the crawl, however, would freeze the “last verified” date on millions of unchanged records, and a New Year rollover would push millions of rows downstream all at once.",
+    "staged-release.action": "After mapping every write path and four downstream consumers, I designed and implemented a split flow: unchanged records keep refreshing their verified date daily, changed values are staged and released together on a fixed day each month, and annual multi-million-row spikes are throttled with a daily cap.",
+    "staged-release.result": "Downstream interfaces receive predictable monthly updates while unchanged records stay fresh and annual traffic spikes remain bounded.",
+    "new-domain.title": "0-to-1 Data Domain Backend: Schema, Four Write APIs, Lock Protection & Warehouse Sync",
+    "new-domain.sub": "10+ normalized tables · LLM-drift deduplication & human-lock safety · Multi-thousand-record sandbox replay · Planner CLI",
+    "new-domain.desc": "Most recently, my role expanded from improving existing pipelines to building a brand-new business data domain backend from scratch. The domain spans hierarchical categories, dynamic typed attributes, option dictionaries, series-level defaults, company-wide values, and adoption case records. Because upstream LLM re-extractions frequently shift item names and non-engineering planners both operate the data source and curate records manually, the architecture had to enforce strict relational integrity at the door, prevent duplicate IDs or accidental overwrites of human edits, and remain effortless for planners to run.",
+    "new-domain.action": "(1) Relational modeling & schema simplification: Designed over a dozen normalized tables, enums, and SQL check constraints from scratch—and proactively simplified the initial draft by consolidating redundant state columns across tables—paired with an S3 master-dictionary import job. (2) Four write APIs, human-lock safety & transactional sync: Built four write endpoints (items, series, company-wide defaults, and case records) with service-account auth, deterministic matching keys to absorb LLM naming drift, row-level concurrency serialization, column- and cell-level manual-lock protection, and in-transaction computation of effective values synced directly to warehouse S3. (3) Multi-thousand-record sandbox replay & planner tooling: Before code review, replayed thousands of real company requests through a local production-parity PostgreSQL sandbox to prove zero failures and 100% idempotent re-runs, shipped a zero-dependency one-command export script for planners, and wrote role-tailored visual specs for business and engineering readers.",
+    "new-domain.result": "The stacked pull requests covering database migrations, master import, four write APIs, manual-lock protection, and warehouse sync all passed review, merged, and deployed to production—giving planners an immediately operable foundation for the new data domain.",
+    "new-domain.d.title": "0-to-1 write, manual-lock protection, and warehouse sync architecture",
+    "new-domain.d.s1": "Upstream extracted records + 1-command planner CLI",
+    "new-domain.d.s2": "4 Write APIs (deterministic matching · concurrency · manual-lock safety)",
+    "new-domain.d.s3": "10+ relational tables + master dictionaries (strict DB constraints)",
+    "new-domain.d.s4": "In-transaction effective-value calculation → real-time warehouse S3 sync",
+    "new-domain.d.note": "Verified 0 errors & 100% idempotent retries across thousands of real requests in local sandbox before release"
   },
   "ja": {
     "back": "戻る",
@@ -428,7 +514,7 @@ const T = {
     "m1.f4": "保存",
     "m2.title": "変更の効果と、ほかのデータへの影響を確かめる",
     "m2.sub": "同じサンプルで変更前後を比べる",
-    "m2.desc": "データを修正するときは、もともと正しかったデータへの影響も確かめます。比較に使うサンプルと判定基準をそろえ、変更前後で何が変わったかを確認します。正しくなった結果と新たに誤りが生じた結果をそれぞれ数え、追加の修正が必要か判断しています。",
+    "m2.desc": "データを修正するときは、もともと正しかったデータへの影響も確かめます。比較に使うサンプルと判定基準をそろえ、変更前後で何が変わったかを確認します。Webページの変化やモデルの出力の揺れを切り分けたい場面では、保存しておいた同じ数百社分のページに対して新しいコードを2回続けて実行し、両方とも安定して出力された結果で実質的な改善を測っています。正しくなった結果と新たに誤りが生じた結果をそれぞれ数え、追加の修正が必要か判断しています。",
     "m2.d.title": "変更前後の結果を比較",
     "m2.d.before": "変更前",
     "m2.d.after": "変更後",
@@ -451,7 +537,7 @@ const T = {
     "m4.d.l3": "既存データを確認・修正（dry-run → 本番実行 → 結果確認）",
     "m4.d.note": "修正結果をもう一度確かめる",
     "method.title": "AIと進める調査・開発",
-    "method.body": "Claudeを開発に活用し、作業を九つの段階に分けています。①私が課題と目標を定める、②AIに調査を依頼する、③私が調査結果の妥当性を判断する、④AIにコード案の作成を依頼する、⑤私が気になる点やリスクの高い箇所を確認する、⑥修正案を調整してPRを作成する、⑦受け入れ基準をMarkdownファイル（.md）に書く、⑧マージ後に基準に沿って検証する、⑨結果をPRのコメントに残す、という流れです。前の議論を引き継がないエージェントにも、反例の検討やレビューを依頼します。課題を明確にし、方針を選び、実際の業務に合う結果が得られたかを確かめることを大切にしています。",
+    "method.body": "Claudeを開発に活用し、作業を九つの段階に分けています。①私が課題と目標を定める、②AIに調査を依頼する、③私が調査結果の妥当性を判断する、④AIにコード案の作成を依頼する、⑤私が気になる点やリスクの高い箇所を確認する、⑥修正案を調整してPRを作成する、⑦受け入れ基準をMarkdownファイル（.md）に書く、⑧マージ後に基準に沿って検証する、⑨結果をPRのコメントに残す、という流れです。コードを書いた後には前の議論を引き継がない新しいセッションで実際の差分に抜けがないかを検証し、同じ箇所を触っている同僚の作業中PRとも事前に仮マージして競合を防いでいます。また、仕様書や重要な報告は企画側・開発側など読み手ごとに要点を分けて具体例と図解を添え、背景を知らない読み手の視点で一度で理解できるかを確かめてから共有し、120件以上の同僚PRのコードレビューでも、手元での再現と読み取り専用の確認を通じて「人手で不合格とした記録が後から届いた自動判定で上書きされる」といった見えにくい不具合をマージ前に防いでいます。",
     "footer.left": "© 2026 楊 天楽",
     "footer.right": "GitHub Pagesで公開しています",
     "meta.title": "仕事での取り組み — 楊 天楽",
@@ -465,7 +551,7 @@ const T = {
     "resume.button": "職務経歴書",
     "m6.title": "繰り返すデータ修正を、再利用できる処理にする",
     "m6.sub": "既存データの修正・発生源の修正・継続的な改善",
-    "m6.desc": "繰り返し発生するデータの誤りに対応するため、修正処理を再利用できるtransformにまとめました。dry-runで確認し、バックアップを取って本番で実行した後、結果を確かめます。同じ方針で本番パイプラインを修正するPRも作成し、誤りの発生を減らしています。1.5か月、約180時間で38件のデータ修正タスクを解決しました。",
+    "m6.desc": "繰り返し発生する本番データの誤りに対応するため、修正処理を再利用できるtransformにまとめました。dry-runで差分を確認し、バックアップを取って本番で実行した後、結果を検証します。同時に発生源の本番パイプラインにも修正PRを出し、再発を防いでいます。一括修正ツールの複数ラベル項目への拡張や、新ルール公開翌日の本番ログ確認による社名変更ケースの即日対応などを含め、約8か月で70件以上のデータ品質・基盤課題を推進しました。",
     "lead.card": "このページでは、仕事の進め方を紹介しています。データの修正方法をツールにまとめ、本番パイプラインの改善につなげた経験は、別のページに詳しく載せています。",
     "lead.link": "最も難しかった開発経験を見る",
     "challenge.button": "最も難しかった開発経験",
@@ -474,7 +560,7 @@ const T = {
     "m6.d.b": "本番パイプラインの修正PRを作成",
     "m6.d.c": "次のバッチで再利用し、結果を確認",
     "m6.d.note": "読み取りのみで確認 → dry-run → バックアップ → 本番実行 → 結果確認",
-    "baseconnect.lead": "Baseconnectのインターンとして、企業情報の抽出とデータ品質の改善に携わっています。WebページやPDFの情報が構造化される過程を調べ、抽出漏れや誤抽出、データの誤りの原因を特定し、生成パイプラインの修正と検証を進めています。3か月で作成した190件のPRは、同僚のレビューを経てマージされました。この取り組みの中で、特定のデータ項目の精度は40％台から85％に、データカバー率は30％台から75％に改善しました。",
+    "baseconnect.lead": "Baseconnectのインターンとして、企業データの抽出・品質改善から、新しいデータ領域をゼロから支えるバックエンド基盤の設計・本番導入まで担当しています。WebページやPDFから構造化データを作る過程の誤抽出・欠落を突き止めてパイプラインを改善し、担当した企業データ項目では抽出精度を40％台から85％、データカバー率を30％台から75％へ引き上げました。さらに大規模データの低コスト選別、外部検索ソースの切り替え、数百万件データの月次一括公開に加え、直近では新しいデータ領域のリレーショナルDB設計（十数テーブル）・4種類の書き込みAPI・人手ロック保護・データ基盤同期を一貫して構築し、初版を本番リリースしています。約8か月で作成した300件近くのPRがマージされ、120件以上の同僚PRレビューと70件以上の課題解決に取り組みました。",
     "holly.title": "販売担当者の料金戦略を反映する、ホテルの在庫・料金管理",
     "holly.role": "<strong>Holly Travel（和旅）｜2017年12月〜2021年12月｜CEOアシスタント（業務改善・開発調整担当）</strong>",
     "holly.body": "<section class=\"case-part\" id=\"holly-context\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">ホテルの在庫・料金を管理するシステム</h3><p>Holly Travelは、B2Bのホテル予約・販売事業を行っていました。ホテルや仕入先と販売チャネルをつなぐシステムで、客室情報、在庫、料金を管理していました。</p><p>販売担当者は、市場の状況に合わせて、客室や宿泊日ごとの在庫の料金を調整します。担当者の料金戦略を日々の販売に反映し、在庫から得られる収益を高めることが、このシステムの目的でした。</p><p>仕入先と販売チャネルはAPIを通じて連携しています。担当者が管理画面で料金調整のルールを設定すると、自動で適用される仕組みです。販売先には、オンライン旅行プラットフォームや店舗を持つ旅行代理店が含まれます。</p></section><section class=\"case-part\" id=\"holly-role\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">実際の操作を観察し、画面案と要件にまとめる</h3><p>CEO直属のアシスタントとして、業務要件の整理と開発調整を担当しました。料金調整に携わる担当者の操作を観察し、必要な機能を整理しました。約5〜10名の開発メンバーと実現できる範囲や難しさを確認し、業務側にも説明しました。双方と相談して、担当者が使いやすく、開発上も実現できる画面案をまとめ、デモと要件文書を作成しました。</p></section><section class=\"case-part\" id=\"holly-tradeoff\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">判断の例：請求書を照合し、経理が確認してから取り込む</h3><p>経理からは、ホテルの請求書情報を社内システムの買掛金情報へ全自動で取り込みたいという要望がありました。私は費用・納期・精度を踏まえて開発側と調整し、まず情報を照合し、その結果を経理担当者が確認してから取り込む方式にまとめました。この機能は本番導入され、実現可能な範囲で自動化しながら、経理の最終判断を残す流れになりました。</p></section><section class=\"case-part\" id=\"holly-approach\"><h3 data-rail-label=\"\" data-rail-icon=\"work\">開発の進行と、ほかの業務要件</h3><p>ガントチャート、タスクの依存関係、工数・コスト、メンバーの稼働可能時間を確認して進捗を管理しました。作業が止まったときは制約を整理し、同じ業務目的を満たす代替案を比較しました。テスト、修正、利用者向けの研修、使用後のフィードバックまで継続して対応しました。</p><p>旅行商品の販売・流通システム、社内の財務管理システム、評価に基づく賞与計算システムの要件整理にも参加しました。</p><p>現場で必要な仕事をもとに面接の質問と評価基準を整理し、評価、面接、新人研修にも参加しました。</p></section>",
@@ -485,20 +571,39 @@ const T = {
     "example.pdf": "PDFの重複文字：文字の座標を調べて原因を特定。通常のページでは追加処理を省き、境界条件も検証しました。",
     "example.clean": "有効なページの誤削除：処理をたどって前処理ルールの誤判定を調査。抽出結果が復元されたことと、新たな誤りの有無を確認しました。",
     "example.source": "出典情報の欠落：データの生成側と受信側を調査。出典をたどれるようにし、受信時のチェックを追加しました。",
-    "metric.scope": "2026年6月初旬〜9月初旬、担当した開発中のデータ項目で、人による作業とAIの支援を組み合わせて改善を進めました。この期間に、精度は40％台から85％、データカバー率は30％台から75％へと変化しました。",
-    "metric.formula": "精度＝正しく抽出できた件数 ÷ 抽出した総件数。データカバー率＝抽出した総件数 ÷ 正解データの件数。",
     "job.body": "出典や進捗を記録する進め方を、自分の就職活動にも活用。",
     "job.link_label": "資料と進捗の管理例を見る",
     "model-cost.title": "低コストのモデルで修正候補を絞り込む",
     "model-cost.sub": "ルールとモデルの判定を、人が確認したサンプルで検証",
     "model-cost.desc": "Web上の情報をまとめて確認する際、全件に有料モデルを使うと費用がかかります。低コストのモデルだけでは、正しい記録まで修正候補に入ることがあります。そこで、確度が高いと判定した修正候補のうち、実際に修正が必要なものの割合を95％以上にすることを目標にしました。",
-    "model-cost.action": "ルールでの絞り込みと、低コストのモデルによる二つの確認を組み合わせる取り組みに携わりました。複数の条件を満たした記録だけを、確度の高い修正候補としました。まず人が判定済みのサンプルと照合し、その後、新たに抽出したサンプルで事前の判定を伏せ、基準を満たすかを検証しました。",
-    "model-cost.result": "検証基準を満たしたグループの候補は低コストで選別でき、有料モデルの利用を大きく減らせました。判断の難しいケースには、有料モデルで追加確認する選択肢も残しました。",
+    "model-cost.action": "明確なルールでの絞り込みと、追加課金の発生しない軽量モデルによる二段階の確認を組み合わせ、複数の条件が一致した記録だけを確度の高い修正候補としました。過去の変更履歴から欠落データを補う場面でも、既存の判定記録とルール・軽量モデルを組み合わせて候補を作り、別セッションの独立レビューで「同じ所在地で社名が似ている別法人を取り違えるリスク」が見つかった際は条件を絞り直して書き込み済みの境界ケースも自ら差し戻しました。",
+    "model-cost.result": "事前の判定を伏せた新サンプルでの検証で95％以上の精度基準を満たしたうえで既存データ全体の選別を完了し、外部の有料モデルや有料検索枠を消費せずに確認と欠落データの復元を進められました。判断の難しい境界ケースだけを個別確認に回しています。",
     "source-evidence.title": "複数の情報源を照合して、見落としを減らす",
     "source-evidence.sub": "根拠の強さと情報の一致度を評価",
     "source-evidence.desc": "Web上では、一つの情報源から得られる情報だけでは判断材料が足りないことがあります。一つの情報源で確認できることを採用の条件にすると、正しい情報まで取りこぼすことがあります。",
     "source-evidence.action": "確認が必要な情報は候補として残し、互いに独立した情報源の内容や日付を突き合わせました。根拠の強さと情報の一致度を点数にし、基準を満たしたものを採用しました。情報が食い違うものや、根拠が足りないものは追加確認に回しました。",
-    "source-evidence.result": "複数の根拠に支えられた記録を拾い上げ、同じ精度基準を保ちながら、収録できる情報の範囲を広げました。"
+    "source-evidence.result": "複数の根拠に支えられた記録を拾い上げ、同じ精度基準を保ちながら、収録できる情報の範囲を広げました。",
+    "search-source.title": "モデルを疑う前に、上流の検索結果の揺れを確かめる",
+    "search-source.sub": "同じ条件での反復実験で原因を切り分け、検索コストと取得率を同時に改善",
+    "search-source.desc": "Web上の対象ページを探す処理で約1割の取りこぼしがあり、当初は判定用のモデルをより高性能で高価なものに替える案が挙がっていました。一方で、別の外部検索APIへ乗り換える案には「従来の検索結果に付く特殊な情報欄が使えなくなる」という懸念がありました。",
+    "search-source.action": "同じ検索語を短い間隔で繰り返す実験を行ったところ、モデルの判定ミスはごくわずかで、従来の外部検索API側で返却結果が大きく揺れていることが分かりました。あわせて全データを集計し、懸念されていた特殊欄にしか情報がないケースが全体の1％未満にとどまることを確かめたうえで、検索APIの切り替えと表記ゆれ・転送リンク対策を実装しました。",
+    "search-source.result": "モデルの単価を上げることなく、検索1回あたりの費用を約3分の1に抑えながら、無作為サンプルでの取得率を大きく引き上げました。",
+    "staged-release.title": "下流との約束とデータ鮮度を両立する、月次一括公開と件数制限",
+    "staged-release.sub": "未変更データの確認日更新・変更値の一時保持・年替わりピークの段階配信",
+    "staged-release.desc": "数百万件規模で巡回更新するデータが毎晩そのまま主テーブルを書き換えていたため、毎月十数日にわたって外部連携APIへ小刻みに差分が流れ、月1回のまとまった更新を想定する利用側の期待とずれていました。ただ、巡回中の同期を単純に止めると、値が変わっていない大多数のデータの「最終確認日」まで更新されなくなり、年替わりで数百万件が一斉に更新対象になる時期には下流へ負荷が集中します。",
+    "staged-release.action": "すべての書き込み経路と四つの下流システムの仕様を洗い出し、「値が変わらない記録は従来どおり毎日確認日を更新し、値が変わった記録だけを一時保持して毎月決まった日にまとめて反映し、年替わりの大量更新時は1日あたりの上限を設けて段階的に送り出す」仕組みを設計・実装しました。",
+    "staged-release.result": "日々の確認日の鮮度を保ちながら外部連携の更新タイミングを月次にそろえ、年替わりのピーク負荷も抑えられる構成にしました。",
+    "new-domain.title": "新しいデータ領域のDB・書き込みAPI・同期基盤をゼロから設計し、初版を本番導入",
+    "new-domain.sub": "十数テーブルの正規化設計・AI表記揺れと人手修正の両立・数千件の実データ事前検証・企画向け1コマンド投入ツール",
+    "new-domain.desc": "直近では既存パイプラインの改善から一歩進み、新しい企業データ領域をゼロから格納・管理・配信するバックエンド基盤の立ち上げを任されました。階層分類、動的な属性項目、選択肢マスタ、シリーズ共通値、企業単位の共通情報、導入事例など構造の異なるデータを一貫して扱う必要があり、さらに上流のAI再抽出では実行のたびに名称や表記が揺れやすく、非エンジニアの企画メンバーがデータ投入を運用しながら人手での個別修正も行うため、「不正データを入り口で防ぐ厳密さ」「重複発番や人手修正の上書き事故ゼロ」「企画メンバーが迷わず使える手軽さ」を同時に満たす設計が求められました。",
+    "new-domain.action": "① データモデリングと制約設計：十数個のリレーショナルテーブルと型・整合性制約をゼロから設計し、初期案を見直して複数テーブルに散らばっていた重複管理列を統合・簡素化しました。マスタ辞書をS3から一括取り込みして下流へ同期するバッチも整備しています。② 4種類の書き込みAPIと保護・同期：主データ・シリーズ・企業共通値・事例の4系統の書き込みAPIとサービスアカウント認証を実装。型番や正規化名から機械的に安定キーを生成して重複登録を防ぎ、同時書き込みの競合制御と「列単位・セル単位の人手ロック保護」を組み込み、保存トランザクション内で優先採用値や最終確認日を計算して下流のデータ基盤S3へリアルタイム同期する構成にしました。③ 実データ数千件の事前リプレイと企画向けツール：レビュー提出前に本番と同構成のローカルDBへ数千件の実リクエストを流し込み、エラーゼロと2回連続投入での完全な冪等性を実証。企画メンバーが環境構築なしでコマンド一つで投入できる書き出しプログラムと、企画・開発それぞれの読み手に合わせた図解入り仕様書も用意しました。",
+    "new-domain.result": "マイグレーション、マスタ取り込み、4種類の書き込みAPI、ロック保護、データ基盤同期を段階的に積み上げた一連のPRがすべてレビューを通過してマージされ、初版の本番デプロイまで完了。企画チームがそのまま実データを投入・運用できる基盤として稼働を開始しました。",
+    "new-domain.d.title": "ゼロから構築した新規データ領域の書き込み・保護・同期フロー",
+    "new-domain.d.s1": "上流抽出データ ＋ 企画向け1コマンド投入ツール",
+    "new-domain.d.s2": "4種類の書き込みAPI（安定キー照合・競合制御・人手ロック保護）",
+    "new-domain.d.s3": "十数個のリレーショナルテーブル ＋ マスタ辞書（制約で不正値を遮断）",
+    "new-domain.d.s4": "トランザクション内で採用値・確認日を計算 → データ基盤（S3）へ即時同期",
+    "new-domain.d.note": "本番導入前に数千件の実リクエストをローカルDBへ流し込み、エラー0件と再実行時の冪等性を検証"
   }
 };
 Site.mount(T, render);
