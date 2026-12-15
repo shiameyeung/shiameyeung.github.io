@@ -29,8 +29,8 @@ window.SiteReading = (() => {
   }
   function home() {
     const work = document.getElementById('work-practice');
-    const tools = document.getElementById('daily-tools');
-    if (work && tools && work.previousElementSibling !== document.querySelector('.introduction')) tools.before(work);
+    const intro = document.querySelector('.introduction');
+    if (work && intro && intro.nextElementSibling !== work) intro.after(work);
     if (work && !document.getElementById('work-context-detail')) {
       const copy = work.querySelector(':scope > p[data-t="work.desc"]');
       const notes = [...work.querySelectorAll(':scope > .stat-note')];
@@ -45,11 +45,7 @@ window.SiteReading = (() => {
     gallery(document.querySelector('.everyday-grid'), 'story.tools');
   }
   function work() {
-    document.querySelectorAll('#jobs > .job').forEach(s => layoutSection(s, s.id + '-detail'));
-    const jobs = document.getElementById('jobs');
-    if (jobs && !jobs.querySelector(':scope > h2')) {
-      jobs.classList.add('reading-chapter'); jobs.prepend(heading('chapter.approach'));
-    }
+    document.querySelectorAll('#jobs .job').forEach(s => layoutSection(s, s.id + '-detail'));
     ['holly', 'studio'].forEach(id => {
       document.querySelectorAll('#' + id + ' .case-part').forEach((s, i) => {
         if (i > 0 && !['holly-role', 'studio-results'].includes(s.id)) layoutSection(s, s.id + '-detail');

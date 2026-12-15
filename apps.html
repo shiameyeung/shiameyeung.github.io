@@ -8,14 +8,14 @@
 <meta property="og:url" content="https://yotenra.com/apps.html">
 <link rel="icon" type="image/svg+xml" href="assets/brand/kiwi-fruit.svg?v=20261027-monochrome-apple">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/brand/kiwi-touch-icon.png?v=20261002-kiwi2">
-<link rel="stylesheet" href="base.css?v=20261108-fulltext1">
+<link rel="stylesheet" href="base.css?v=20261215-88">
 
-<link rel="stylesheet" href="apps.css?v=20261031-job-workflow">
-<link rel="stylesheet" href="navigation.css?v=20261108-fulltext2">
-<link rel="stylesheet" href="capability-diagrams.css?v=20261108-diagrams1">
-<script src="capability-diagrams.js?v=20261111-direct1" defer></script>
-<link rel="stylesheet" href="technical-diagrams.css?v=20261109-tech1">
-<script src="technical-diagrams.js?v=20261109-tech1" defer></script>
+<link rel="stylesheet" href="apps.css?v=20261215-88">
+<link rel="stylesheet" href="navigation.css?v=20261215-88">
+<link rel="stylesheet" href="capability-diagrams.css?v=20261215-88">
+<script src="capability-diagrams.js?v=20261215-88" defer></script>
+<link rel="stylesheet" href="technical-diagrams.css?v=20261215-88">
+<script src="technical-diagrams.js?v=20261215-88" defer></script>
 </head>
 <body><noscript data-static-fallback="true">&amp;lt;style&amp;gt;.langbar,.work-tabs{display:none!important}[role="tabpanel"][hidden]{display:block!important}[role="tabpanel"]+[role="tabpanel"]{margin-top:64px}&amp;lt;/style&amp;gt;&amp;lt;nav class="no-script-nav" aria-label="メニュー"&amp;gt;&amp;lt;a href="index.html"&amp;gt;ホーム&amp;lt;/a&amp;gt;&amp;lt;a href="apps.html"&amp;gt;プロジェクト&amp;lt;/a&amp;gt;&amp;lt;a href="work.html"&amp;gt;仕事での取り組み&amp;lt;/a&amp;gt;&amp;lt;a href="resume.html"&amp;gt;職務経歴書&amp;lt;/a&amp;gt;&amp;lt;/nav&amp;gt;&lt;nav class="no-script-nav" aria-label="操作デモ"&gt;&lt;a href="https://aws.yotenra.com/?demo=1"&gt;AWS Pass It&lt;/a&gt;&lt;a href="demos/cal/"&gt;CalTracker&lt;/a&gt;&lt;a href="demos/ootd/"&gt;OOTD&lt;/a&gt;&lt;a href="https://yotenra.com/oss-dependency-sna/"&gt;OSSの依存関係を分析 · 修士研究&lt;/a&gt;&lt;a href="https://github.com/shiameyeung/CorpLink-AI"&gt;CorpLink-AI&lt;/a&gt;&lt;/nav&gt;</noscript>
 <div class="wrap">
@@ -45,9 +45,9 @@
   </footer>
 </div>
 
-<script src="navigation.js?v=20261108-fulltext1"></script>
-<script src="reading.js?v=20261108-fulltext1"></script>
-<script src="shared.js?v=20261027-progressive2"></script>
+<script src="navigation.js?v=20261215-88"></script>
+<script src="reading.js?v=20261215-88"></script>
+<script src="shared.js?v=20261215-88"></script>
 <script src="email-copy.js?v=20261002-kiwi2"></script>
 <script src="apps-demo.js"></script>
 <script>
@@ -211,9 +211,10 @@ function render(lang,t) {
       head.querySelector('h1').insertAdjacentHTML('afterend',`<div class="project-demo-hero" style="--tone:${app.tone};--tint:${app.tint};--paper:${app.paper}"><div class="project-demo-slot"><div class="app-entry-links"><a class="enter enter-demo" href="${url}" target="_blank" rel="noopener">${copy.demoEnter}</a><a class="enter enter-secondary" href="${fullUrl.href}" target="_blank" rel="noopener">${copy.demoExit}</a></div></div><p class="app-access-note">${t[selected+'.locked']}</p></div>`);
     }
   }
-  const card=id=>{const a=APPS.find(x=>x.id===id), actual=!!SHOTS[id];return `<a class="project-overview-card" href="apps.html?project=${id}">${actual?`<img src="assets/shots/${id}_${id==='aws'?'home':id==='cal'?'today':'wardrobe'}_${lang}.webp${id==='aws'||id==='cal'||id==='ootd'?'?v=20261030':''}" alt="" loading="lazy">`:`<span class="overview-mark" aria-hidden="true">${a.mark}</span>`}<div><h2>${t[id+'.title'].split(' · ')[0]}</h2><p>${t[id+'.desc']}</p><span class="card-link">${SiteNavigation.label(lang,'nav.read')} →</span></div></a>`;};
+  const card=id=>{const a=APPS.find(x=>x.id===id), actual=!!SHOTS[id], shotKey=id==='aws'?'home':id==='cal'?'today':'wardrobe', badge=FULL_DEMOS[id]?t['demo.badge']:(id==='sna'?t['demo.badge.sna']:'');return `<a class="project-overview-card" href="apps.html?project=${id}">${actual?`<div class="card-cover-wrap"><img src="assets/shots/${id}_${shotKey}_${lang}.webp?v=20261030" data-shot="${id}_${shotKey}" alt="" loading="eager" decoding="async"></div>`:`<span class="overview-mark" aria-hidden="true">${a.mark}</span>`}<div>${badge?`<span class="live-demo-badge">${badge}</span>`:''}<h2>${t[id+'.title'].split(' · ')[0]}</h2><p>${t[id+'.desc']}</p><span class="card-link">${SiteNavigation.label(lang,'nav.read')} →</span></div></a>`;};
   if(!selected) {
     document.getElementById('apps').innerHTML=`<div class="project-overview-grid">${all.slice(0,3).map(card).join('')}</div><section class="research-overview"><h2 class="section-heading" data-rail-key="chapter.research">${SiteNavigation.label(lang,'story.research')}</h2><div class="project-overview-grid research-grid">${all.slice(3).map(card).join('')}</div></section>${renderJobWorkflow(t)}`;
+    document.querySelectorAll('[data-shot]').forEach(img=>img.onerror=()=>{if(!img.dataset.fallback){img.dataset.fallback='true';img.src=`assets/shots/${img.dataset.shot}_zh.webp?v=20261030`;}});
     return;
   }
   document.getElementById('apps').innerHTML=order.map(id=>{
@@ -537,19 +538,19 @@ const T = {
     "try.aws": "先切换考试，做一道题，再打开错题本和模考记录，了解如何复习。",
     "try.cal": "添加一条饮食记录，看看体重趋势与每日目标如何关联。",
     "try.ootd": "记录一件今天穿过的衣服，再打开物品详情，查看穿着次数和收纳位置。",
-    "job.title": "把求职资料和进度放在一起管理",
-    "job.subtitle": "保留出处，跟随变化更新相关资料",
-    "job.hero": "把经历和成果连同出处整理，再用于网站与应募材料的起草。用途、优先次序和采用哪些表达由我决定，AI负责资料整理、文案与页面制作。保存进度、核验结果和下一步，让工作能在另一段对话中接着进行。",
+    "job.title": "单一事实源（Source of Truth）与跨 AI 会话文档同步体系",
+    "job.subtitle": "结构化事实卡 · 变更影响追踪 · 独立会话校验",
+    "job.hero": "将 60+ 张带一手证据定位的结构化事实卡作为唯一事实源，统一驱动中、日、英网页与多套文档的同步更新。公开边界、信息取舍与定稿判断由我负责，AI 承担草稿生成与一致性核查；配合分级索引（INDEX）与流水账断点，跨任意新会话均可零误差接续。",
     "job.summary.0.label": "原始资料",
     "job.summary.0.value": "事实与出处",
     "job.summary.1.label": "接着推进",
     "job.summary.1.value": "进度与下一步",
     "job.summary.2.label": "处理变化",
     "job.summary.2.value": "更新位置与核验结果",
-    "job.problem.heading": "不同资料，各有更新时机",
-    "job.problem.body": "经历记录、招聘信息和应募材料的更新时机各不相同。我希望新信息出现时能找到需要修改的地方，也能从保存的记录继续跨对话的工作。",
-    "job.choices.heading": "把原始记录与各用途的资料连起来",
-    "job.choices.body": "先整理经历、成果和出处，确认可公开的范围。每份文案都能追溯到原始记录，变化发生时核对相关资料和更新位置。逐项保存进度，为等待确认的项目写明下一步。",
+    "job.problem.heading": "多语种多载体更新易失步，长对话上下文易压缩丢失",
+    "job.problem.body": "当项目成果持续增加时，手工维护中日英多端页面与长短版文档极易产生口径偏差；同时跨天长任务中，大模型上下文压缩容易导致早期拍板的边界条件被遗忘。",
+    "job.choices.heading": "绑定原始出处的事实卡与 P0/P1/P2 决策索引",
+    "job.choices.body": "先将每项实绩沉淀为绑定原始记录的事实卡并固化脱敏与表达规范，再把核心目标、禁区与拍板决定按 P0/P1/P2 记入单行索引，每次新会话开工前强制读取 P0。",
     "job.design.heading": "我决定什么，交给AI做什么",
     "job.design.0.label": "保留依据",
     "job.design.0.body": "要求修改建议附上依据和前后文本。AI整理资料与文案，我核对内容并决定是否采用。",
@@ -563,10 +564,12 @@ const T = {
     "job.design.4.body": "优先展示实务中的问题梳理与AI工作流改进。我决定内容和顺序，AI整理文案。",
     "job.design.5.label": "保存提交时的版本",
     "job.design.5.body": "要求保存实际使用的回答、附件和提交时间。AI整理原稿与记录，供之后回看。",
-    "job.outputs.heading": "在自己的求职中持续使用",
-    "job.outputs.body": "保存事实资料、各用途的文案，以及进度、核验和提交记录。公开资料更新后，检查网页显示与下载文件，并保留核验结果。",
+    "job.outputs.heading": "自动化构建校验与发布后字节级回读",
+    "job.outputs.body": "每次同步均自动运行三语键集对齐、保密词零命中扫描、PDF 中日文字体子集类型断言（Type1 防乱码）及线上 SHA-256 独立回读校验，闭环保障交付质量。",
     "job.insight.heading": "把这套做法带到AI相关工作中",
-    "job.insight.body": "把任务交给AI时，具体说明参考什么信息、按什么顺序推进，以及如何核验结果。我希望把对使用者判断和后续变更的考虑，也用于业务流程与工具设计。"
+    "job.insight.body": "把任务交给AI时，具体说明参考什么信息、按什么顺序推进，以及如何核验结果。我希望把对使用者判断和后续变更的考虑，也用于业务流程与工具设计。",
+    "demo.badge": "免登录在线体验",
+    "demo.badge.sna": "公开交互演示"
   },
   "en": {
     "back": "Back",
@@ -876,19 +879,19 @@ const T = {
     "try.aws": "Start by switching exams and answering one question. Then open mistake review or mock exam history to see how the review process works.",
     "try.cal": "Log one meal, then see how the weight trend relates to the daily target.",
     "try.ootd": "Log one item you wore today. Open its details to see the wear count and storage location.",
-    "job.title": "Managing job search materials and progress",
-    "job.subtitle": "Track sources and keep materials up to date",
-    "job.hero": "I use records of my experience and achievements, with sources, to prepare website copy and application materials. I decide the purpose, priorities and final wording; AI organises the material and creates drafts and pages. I save progress, review results and next steps so work can resume in another chat.",
+    "job.title": "Single-Source-of-Truth & Multi-Session AI Documentation Sync",
+    "job.subtitle": "Source-linked fact cards · Impact tracking · Automated verification",
+    "job.hero": "A documentation pipeline driven by 60+ source-linked fact cards that keeps Japanese, Chinese, and English pages and downloadable artifacts synchronized. I own scope, redaction rules, and final wording while AI assists with drafting and consistency checks—backed by priority indexes (INDEX) so separate sessions resume cleanly without context loss.",
     "job.summary.0.label": "Source material",
     "job.summary.0.value": "Facts and sources",
     "job.summary.1.label": "Resuming work",
     "job.summary.1.value": "Progress and next steps",
     "job.summary.2.label": "Managing changes",
     "job.summary.2.value": "Updates and review results",
-    "job.problem.heading": "Updated at different times",
-    "job.problem.body": "Career records, job listings and application materials are updated at different times. I want to know what needs changing when new information arrives, and to resume work across chats using saved records.",
-    "job.choices.heading": "Link source records to each draft",
-    "job.choices.body": "I first organise my experience and achievements with their sources and check what can be shared publicly. Each draft can be traced to the original records. When something changes, I check the related materials and where updates are needed. I save progress for each task and add next steps to items awaiting confirmation.",
+    "job.problem.heading": "Preventing drift across languages and context loss across long AI sessions",
+    "job.problem.body": "Updating multilingual pages and documents manually as new engineering milestones land invites subtle inconsistencies, while context compaction in multi-day AI workflows can drop earlier constraints.",
+    "job.choices.heading": "Primary-source fact cards paired with P0/P1/P2 decision indexes",
+    "job.choices.body": "Every claim maps back to primary evidence (PRs, design specs, test logs) under unified desensitization rules, while non-negotiable decisions live in a compact P0 index loaded at the start of every session.",
     "job.design.heading": "What I decide and what AI does",
     "job.design.0.label": "Keep evidence with each change",
     "job.design.0.body": "I ask AI to include the basis for each proposed change and show the original and revised text. AI organises the material and drafts; I review the content and decide what to use.",
@@ -902,10 +905,12 @@ const T = {
     "job.design.4.body": "I prioritise examples from practical work: clarifying problems and improving workflows with AI. I decide what to communicate and in what order; AI drafts the text.",
     "job.design.5.label": "Save the submitted version",
     "job.design.5.body": "I ask AI to save the answers and attachments used in each application, along with the submission date and time. AI organises the drafts and records so I can revisit them later.",
-    "job.outputs.heading": "What I use in my own job search",
-    "job.outputs.body": "I keep source records, drafts for different purposes, and records of progress, review results and submissions. After updating public materials, I check the pages and downloadable files and save the results.",
+    "job.outputs.heading": "Automated build assertions and post-deploy SHA-256 readback",
+    "job.outputs.body": "Scripts enforce trilingual key parity, confidential-term scans, PDF CJK Type1 font-embedding assertions, and byte-level SHA-256 readbacks after deployment.",
     "job.insight.heading": "Bringing this approach to work with AI",
-    "job.insight.body": "When assigning work to AI, I specify the information to use, the order of tasks and how to check the results. I want to apply this approach to designing workflows and tools, including how people make decisions and manage changes."
+    "job.insight.body": "When assigning work to AI, I specify the information to use, the order of tasks and how to check the results. I want to apply this approach to designing workflows and tools, including how people make decisions and manage changes.",
+    "demo.badge": "Live Demo · No sign-in",
+    "demo.badge.sna": "Interactive Demo"
   },
   "ja": {
     "back": "戻る",
@@ -1215,19 +1220,19 @@ const T = {
     "try.aws": "まず試験を切り替え、1問解いてみてください。そのあと、誤答ノートや模擬試験の記録を開くと、復習の流れを確かめられます。",
     "try.cal": "食事を1件記録し、体重の推移と1日の目標がどのようにつながるかを見てみてください。",
     "try.ootd": "今日着た服を1点記録してみてください。アイテムの詳細を開くと、着用回数と収納場所を確認できます。",
-    "job.title": "就職活動の資料と進捗をまとめる",
-    "job.subtitle": "出典をたどり、変更に合わせて更新する",
-    "job.hero": "経歴や実績を出典とともに整理し、Webサイトや応募書類の文案につなげる。用途や優先順位、採用する表現は私が決め、AIが資料整理や文案・ページの作成を担当する。別のチャットでも作業を再開できるよう、進捗、確認結果、次の手順を残す。",
+    "job.title": "単一事実源（Source of Truth）と複数AIセッションの資料同期システム",
+    "job.subtitle": "構造化ファクトカード・変更影響の追跡・別セッション独立検証",
+    "job.hero": "60枚以上の出典付きファクトカードを単一の事実源として管理し、日・中・英のWebページや各種ドキュメントへ一貫して反映するドキュメント基盤です。方針・公開範囲・採用表現は私が判断し、AIが下書き生成と整合性チェックを担当。会話が変わっても中断箇所から正確に再開できるよう、索引（INDEX）と検証記録を残しています。",
     "job.summary.0.label": "元の情報",
     "job.summary.0.value": "事実と出典",
     "job.summary.1.label": "作業の続き",
     "job.summary.1.value": "進捗と次の手順",
     "job.summary.2.label": "変更への対応",
     "job.summary.2.value": "更新先と確認結果",
-    "job.problem.heading": "資料ごとに異なる更新時期",
-    "job.problem.body": "経歴の記録、求人情報、応募書類は、それぞれ更新の時期が違う。新しい情報に合わせて修正箇所を確認し、チャットをまたぐ作業も、保存した記録から再開できるようにしたい。",
-    "job.choices.heading": "元の情報と用途ごとの資料をつなぐ",
-    "job.choices.body": "まず経歴や実績を出典とともに整理し、公開できる範囲を確認。各文案から元の記録をたどれるようにし、変更時は関連資料と更新先を確認する。進捗は作業ごとに保存し、確認待ちの項目には次の手順を添える。",
+    "job.problem.heading": "複数言語・複数媒体での更新ずれと文脈の揮発",
+    "job.problem.body": "実績が増えるたびに日・中・英のページや長短の資料を個別に直すと、数値や表現の食い違いが起きやすくなります。また、長いAIセッションでは文脈圧縮によって過去の決定事項が抜け落ちる課題がありました。",
+    "job.choices.heading": "一次出典に紐づくファクトカードと重要度別インデックス",
+    "job.choices.body": "すべての実績を一次記録（PR番号・設計書・検証ログ）付きのファクトカードに集約し、公開ルールと脱敏基準を一元化。重要な決定事項はP0/P1/P2の索引に1行ずつ記録し、新しいセッション開始時に必ず読み込む構成にしました。",
     "job.design.heading": "私が決めること、AIに任せること",
     "job.design.0.label": "根拠を残す",
     "job.design.0.body": "変更案には根拠と変更前後の文章を添えるよう依頼。AIが資料と文案を整理し、私が内容を確認して採用を決める。",
@@ -1241,10 +1246,12 @@ const T = {
     "job.design.4.body": "実務での課題整理と、AIを使った作業の流れの改善を優先。私が伝えたい内容と順番を決め、AIが文案を整える。",
     "job.design.5.label": "提出時の版を保存する",
     "job.design.5.body": "実際に使った回答、添付資料、提出日時を残すよう依頼。AIが原稿と記録を整理し、後から読み返せるようにする。",
-    "job.outputs.heading": "自分の就職活動で使っているもの",
-    "job.outputs.body": "事実をまとめた資料、用途ごとの文案、進捗・確認結果・提出内容の記録を保存。公開する資料を更新した後は、ページの表示や配布ファイルを確認し、その結果も残す。",
+    "job.outputs.heading": "自動検証スクリプトと配布ファイルの回読確認",
+    "job.outputs.body": "更新時は三言語のキー一致チェック、機密語句スキャン、PDFフォント埋め込み検査（CJK Type1検証）、公開後のSHA-256一致確認までをスクリプトで自動検証し、手作業の見落としを防いでいます。",
     "job.insight.heading": "AIを使う仕事につなげる",
-    "job.insight.body": "AIに作業を任せるときは、参照する情報、進める順番、確認方法を具体的に決める。使う人の判断や変更時の手順まで考えるこの進め方を、業務やツールの設計にも生かしたい。"
+    "job.insight.body": "AIに作業を任せるときは、参照する情報、進める順番、確認方法を具体的に決める。使う人の判断や変更時の手順まで考えるこの進め方を、業務やツールの設計にも生かしたい。",
+    "demo.badge": "体験版・ログイン不要",
+    "demo.badge.sna": "公開インタラクティブデモ"
   }
 };
 Site.mount(T, render);

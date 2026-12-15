@@ -34,7 +34,10 @@ window.SiteNavigation = (() => {
     "chapter.repair": "修正与源头改善",
     "chapter.tradeoffs": "困难与取舍",
     "chapter.results": "成果",
-    "chapter.approach": "工作方式",
+    "chapter.approach": "质量与开发流程",
+    "chapter.deliveries": "核心架构与交付",
+    "rail.holly": "Holly Travel",
+    "rail.studio": "Studio Keya_cc",
     "chapter.references": "参考资料",
     "chapter.research": "研究与探索",
     "chapter.m5": "工作台",
@@ -94,7 +97,10 @@ window.SiteNavigation = (() => {
     "chapter.repair": "修正と根本的な改善",
     "chapter.tradeoffs": "課題と取捨選択",
     "chapter.results": "成果",
-    "chapter.approach": "仕事の進め方",
+    "chapter.approach": "開発プロセス",
+    "chapter.deliveries": "主な基盤構築・実装",
+    "rail.holly": "Holly Travel",
+    "rail.studio": "Studio Keya_cc",
     "chapter.references": "参考資料",
     "chapter.research": "研究・探究",
     "chapter.m5": "作業ダッシュボード",
@@ -154,7 +160,10 @@ window.SiteNavigation = (() => {
     "chapter.repair": "Fixes & improvements",
     "chapter.tradeoffs": "Challenges & trade-offs",
     "chapter.results": "Results",
-    "chapter.approach": "How I work",
+    "chapter.approach": "Engineering process",
+    "chapter.deliveries": "Key deliveries",
+    "rail.holly": "Holly Travel",
+    "rail.studio": "Studio Keya_cc",
     "chapter.references": "References",
     "chapter.research": "Research & exploration",
     "chapter.m5": "Dashboard",
@@ -185,7 +194,7 @@ window.SiteNavigation = (() => {
   const label = (lang, key) => labels[lang]?.[key];
   const escape = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
   const link = (href, text, current = false) => `<a href="${escape(href)}"${current ? ' aria-current="page"' : ''}>${escape(text)}</a>`;
-  const desktop = matchMedia('(min-width: 1280px)');
+  const desktop = matchMedia('(min-width: 1340px)');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let language = 'ja', sections = [], signature = '', scrollFrame = 0, refreshFrame = 0, watching = false, layoutObserver = null;
 
@@ -212,7 +221,7 @@ window.SiteNavigation = (() => {
   function collectSections() {
     const used = new Set();
     return [...document.querySelectorAll('.wrap h2,.wrap [data-rail-label]')].flatMap((heading, index) => {
-      if (heading.closest('a,nav,footer,.facts,.resume-card,[data-rail-exclude],[hidden]')) return [];
+      if (heading.closest('a,nav,footer,.facts,.resume-card,.resume-glance,.job-head,.case-part,[data-rail-exclude],[hidden]')) return [];
       if (!heading.closest('main,section') && !heading.hasAttribute('data-rail-label')) return [];
       const text = heading.dataset.railLabel || headingText(heading);
       if (!text || /^\d+$/.test(text)) return [];
@@ -236,9 +245,9 @@ window.SiteNavigation = (() => {
   function syncHeaderHeight() {
     const root = document.documentElement;
     const headerHeight = Math.ceil(document.getElementById('site-header')?.getBoundingClientRect().height || 0);
-    const localHeight = Math.ceil(document.getElementById('page-navigation')?.getBoundingClientRect().height || 0);
     root.style.setProperty('--nav-height', `${headerHeight}px`);
-    root.style.setProperty('--page-nav-height', `${localHeight}px`);
+    root.style.setProperty('--page-nav-height', '0px');
+    const localHeight = 0;
     const slot = document.querySelector('.project-demo-slot');
     const entries = slot?.querySelector('.app-entry-links');
     if (!entries) { root.style.setProperty('--demo-entry-height', '0px'); return; }

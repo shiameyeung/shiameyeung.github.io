@@ -139,9 +139,9 @@ h1,h2,h3,h4,h5,h6{font-family:inherit}
 ::selection{background:#d2d2d7;color:#1d1d1f}
 
 /* Full text and all cards remain visible in the reading flow. */
-.reading-detail{margin:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:transparent}
+.reading-detail{margin:14px 0;border:0;background:transparent}
 .reading-detail+.reading-detail{border-top:0}
-.reading-detail>[data-reading-heading]{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;color:var(--ink)}
+.reading-detail>[data-reading-heading]{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0 10px;color:var(--ink)}
 
 
 
@@ -170,3 +170,26 @@ h1,h2,h3,h4,h5,h6{font-family:inherit}
 .no-script-nav{display:flex;flex-wrap:wrap;gap:20px;padding:18px 24px;border-bottom:1px solid var(--line);font-size:14px}
 @media(max-width:650px){.reading-detail>[data-reading-heading]{padding:19px 0;gap:16px}.reading-detail-body{padding-bottom:22px}.reading-grid{gap:15px}.reading-chapter>h2{font-size:23px}}
 @media print{div.reading-detail{display:block!important}.reading-detail>[data-reading-heading]{break-after:avoid}.reading-detail-body{display:block!important}.reading-grid{display:block!important;overflow:visible!important}.reading-grid>*{margin-bottom:20px}}
+
+
+/* #88 Readability & Affordance Upgrade: clear distinction between interactive cards (white + crisp border + hover lift) and static display blocks (soft #f5f5f7). */
+.hero-specs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.hero-specs span{display:inline-flex;align-items:center;padding:5px 12px;border-radius:999px;background:#f5f5f7;border:1px solid #e5e5ea;font-size:12.5px;font-weight:500;color:#1d1d1f;line-height:1.45}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 0;align-items:center}
+.hero-btn-primary{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;background:#1d1d1f;color:#ffffff;font-size:14px;font-weight:600;text-decoration:none;transition:background .15s,transform .15s}
+.hero-btn-primary:hover{background:#3a3a3c;transform:translateY(-1px)}
+.hero-btn-secondary{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;background:#ffffff;color:#1d1d1f;border:1px solid #c7c7cc;font-size:13.5px;font-weight:600;text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.04);transition:border-color .15s,background .15s,transform .15s}
+.hero-btn-secondary:hover{border-color:#1d1d1f;background:#f5f5f7;transform:translateY(-1px)}
+
+/* Interactive card affordance */
+.feature-card,.small-project,.earlier-work-card,.project-overview-card,.links a{background:#ffffff!important;border:1px solid #c7c7cc!important;box-shadow:0 2px 8px rgba(0,0,0,.035);transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+.feature-card:hover,.small-project:hover,.earlier-work-card:hover,.project-overview-card:hover,.links a:hover{border-color:#1d1d1f!important;box-shadow:0 8px 22px rgba(0,0,0,.08);transform:translateY(-2px)}
+
+/* Static non-clickable display blocks stay flat soft grey without button-like border contrast */
+.stat{background:#ffffff;border:1px solid #e5e5ea;box-shadow:none}
+.stat span,.stat-note{font-size:12px;color:var(--muted)}
+
+/* Structured bullet points for multi-step engineering narratives */
+.structured-points{margin:10px 0 12px;padding-left:20px;display:flex;flex-direction:column;gap:10px}
+.structured-points li{font-size:14.5px;line-height:1.8;color:#1d1d1f}
+.structured-points li strong{color:#1d1d1f;font-weight:700}

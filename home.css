@@ -54,3 +54,9 @@ footer { align-items: center; }
 .footer-kiwi { justify-content: center; width: 44px; height: 44px; border-radius: 8px; }
 .footer-kiwi img { display: block; }
 .footer-kiwi:focus-visible { outline: 2px solid currentColor; }
+
+.home-page .explore .entry-card{background:#ffffff;border:1px solid #c7c7cc;box-shadow:0 2px 10px rgba(0,0,0,.04);transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+.home-page .explore .entry-card:hover{background:#ffffff;border-color:#1d1d1f;box-shadow:0 8px 24px rgba(0,0,0,.08);transform:translateY(-2px)}
+.home-page .explore .entry-card--primary{border-color:#1d1d1f;border-width:1.5px}
+.home-page .card-link{background:#ffffff;border-color:#c7c7cc}
+.home-page .feature-card:hover .card-link,.home-page .small-project:hover .card-link,.home-page .earlier-work-card:hover .card-link{border-color:#1d1d1f;background:#1d1d1f;color:#ffffff}
