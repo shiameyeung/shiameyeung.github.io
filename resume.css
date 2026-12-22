@@ -1,4 +1,4 @@
-/* #88 Employer-focused Résumé page: 30-second scannable snapshot + primary downloads + secondary JIS Rirekisho in EN/ZH */
+/* Overview block + two-document download layout */
 .resume-glance{background:#f5f5f7;border:1px solid #e5e5ea;border-radius:20px;padding:26px 28px;margin:0 0 26px}
 .resume-glance h2{font-size:18px;line-height:1.4;margin:0 0 16px;letter-spacing:-.01em}
 .glance-specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 18px}
@@ -12,7 +12,7 @@
 .glance-body strong{display:block;color:#1d1d1f;font-size:14px;margin-bottom:2px}
 .glance-body span{color:#424245;font-size:13px}
 
-.resume-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding-bottom:36px}
+.resume-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-bottom:36px}
 .resume-card{display:flex;flex-direction:column;min-width:0;background:#ffffff;border:1px solid #c7c7cc;border-radius:var(--radius);padding:26px;box-shadow:0 2px 8px rgba(0,0,0,.035)}
 .resume-card--primary{border-color:#1d1d1f;border-width:1.5px}
 .resume-card h2{font-size:20px;line-height:1.45;margin:0 0 14px;overflow-wrap:anywhere}
@@ -22,22 +22,9 @@
 .resume-downloads{display:flex;align-items:flex-start;flex-direction:column;gap:14px;margin-top:auto}
 .resume-downloads a{max-width:100%;overflow-wrap:anywhere}
 
-/* When viewing in English or Chinese, make the 2 English/Chinese resumes large 2-col cards and demote the Japanese-only Rirekisho to a compact full-width secondary row below! */
-html:not([lang^="ja"]) .resume-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-html:not([lang^="ja"]) .resume-card--rirekisho{grid-column:1/-1;background:#f5f5f7;border:1px solid #d2d2d7;box-shadow:none;flex-direction:row;align-items:center;justify-content:space-between;gap:24px;padding:20px 24px}
-html:not([lang^="ja"]) .resume-card--rirekisho .rirekisho-copy{max-width:44em}
-html:not([lang^="ja"]) .resume-card--rirekisho h2{font-size:17px;margin:0 0 6px}
-html:not([lang^="ja"]) .resume-card--rirekisho .resume-use{margin:0 0 4px;font-size:13px}
-html:not([lang^="ja"]) .resume-card--rirekisho .resume-pages{margin:0}
-html:not([lang^="ja"]) .resume-card--rirekisho .resume-downloads{margin-top:0;flex-direction:row;align-items:center;gap:14px;flex-shrink:0}
-html:not([lang^="ja"]) .resume-card--rirekisho .primary-link{background:#ffffff;color:#1d1d1f;border:1px solid #c7c7cc}
-html:not([lang^="ja"]) .resume-card--rirekisho .primary-link:hover{border-color:#1d1d1f;background:#ebebf0}
-
 @media(max-width:900px){
   .glance-specs{grid-template-columns:1fr}
-  .resume-grid{grid-template-columns:1fr!important}
-  html:not([lang^="ja"]) .resume-card--rirekisho{flex-direction:column;align-items:flex-start}
-  html:not([lang^="ja"]) .resume-card--rirekisho .resume-downloads{flex-direction:row;flex-wrap:wrap}
+  .resume-grid{grid-template-columns:1fr}
 }
 @media(max-width:600px){
   .resume-glance{padding:20px 18px}
